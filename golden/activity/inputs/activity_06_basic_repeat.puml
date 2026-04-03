@@ -1,0 +1,6 @@
+@startuml
+repeat
+    :Action;
+backward :Going back;
+repeat while (condition)
+@enduml

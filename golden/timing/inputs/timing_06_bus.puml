@@ -1,0 +1,16 @@
+@startuml
+robust "Address Bus" as A
+robust "Data Bus" as D
+robust "Control" as C
+@0
+A is A0
+D is D0
+C is Idle
+@10
+A is A1
+@20
+D is D1
+C is Read
+@30
+C is Idle
+@enduml

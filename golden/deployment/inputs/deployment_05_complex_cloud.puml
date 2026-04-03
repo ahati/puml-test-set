@@ -1,0 +1,29 @@
+@startuml
+title Cloud Deployment
+
+node "Load Balancer" as LB {
+    component nginx
+}
+
+node "Web Server 1" as WS1 {
+    component app
+}
+
+node "Web Server 2" as WS2 {
+    component app
+}
+
+node "Application Server" as AS {
+    component service
+}
+
+node "Database Server" as DB {
+    database postgres
+}
+
+LB --> WS1
+LB --> WS2
+WS1 --> AS
+WS2 --> AS
+AS --> DB
+@enduml

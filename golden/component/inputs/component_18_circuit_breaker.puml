@@ -1,0 +1,9 @@
+@startuml
+component [Client]
+component [Circuit Breaker]
+component [Service A] as SA
+component [Service B] as SB
+[Client] --> [Circuit Breaker]
+[Circuit Breaker] --> SA : closed
+[Circuit Breaker] --> SB : fallback
+@enduml

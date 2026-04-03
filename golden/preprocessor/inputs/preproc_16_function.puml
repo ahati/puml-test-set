@@ -1,0 +1,7 @@
+@startuml
+!function $double($n)
+  !return $n * 2
+!endfunction
+note left: Double of 5 is $double(5)
+Alice -> Bob: Hello
+@enduml

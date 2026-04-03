@@ -1,0 +1,42 @@
+@startuml microservices_network
+nwdiag {
+  network api_gateway {
+    address = "172.16.1.0/24"
+    
+    gateway01 [address = "172.16.1.1"]
+    gateway02 [address = "172.16.1.2"]
+    auth_service [address = "172.16.1.10"]
+  }
+  
+  network service_mesh {
+    address = "172.16.2.0/24"
+    
+    gateway01 [address = "172.16.2.1"]
+    gateway02 [address = "172.16.2.2"]
+    
+    group core_services {
+      user_service [address = "172.16.2.10"]
+      order_service [address = "172.16.2.11"]
+      product_service [address = "172.16.2.12"]
+      payment_service [address = "172.16.2.13"]
+    }
+    
+    group support_services {
+      notification_service [address = "172.16.2.20"]
+      logging_service [address = "172.16.2.21"]
+      config_service [address = "172.16.2.22"]
+    }
+  }
+  
+  network data_layer {
+    address = "172.16.3.0/24"
+    
+    user_service [address = "172.16.3.10"]
+    order_service [address = "172.16.3.11"]
+    product_service [address = "172.16.3.12"]
+    
+    redis_cache [address = "172.16.3.50"]
+    message_queue [address = "172.16.3.51"]
+  }
+}
+@enduml

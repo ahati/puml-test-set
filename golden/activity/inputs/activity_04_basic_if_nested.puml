@@ -1,0 +1,7 @@
+@startuml
+if (outer) then (yes)
+    if (inner) then (yes)
+        :Deep action;
+    endif
+endif
+@enduml

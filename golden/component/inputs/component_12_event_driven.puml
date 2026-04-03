@@ -1,0 +1,9 @@
+@startuml
+component [Event Producer]
+component [Event Bus]
+component [Event Consumer 1]
+component [Event Consumer 2]
+[Event Producer] --> [Event Bus]
+[Event Bus] --> [Event Consumer 1]
+[Event Bus] --> [Event Consumer 2]
+@enduml

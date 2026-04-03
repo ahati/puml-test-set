@@ -1,0 +1,7 @@
+@startuml
+!startsub greeting
+Alice -> Bob : Hello
+Bob -> Alice : Hi there
+!endsub
+!include sub://greeting
+@enduml

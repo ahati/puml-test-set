@@ -1,0 +1,12 @@
+@startgantt
+[Requirements] lasts 10 days
+[Design] lasts 14 days
+[Design] starts at [Requirements]'s end
+[Development] lasts 20 days
+[Development] starts at [Design]'s end
+[Testing] lasts 10 days
+[Testing] starts at [Development]'s end
+[Requirements] -> [Design]
+[Design] -> [Development]
+[Development] -> [Testing]
+@endgantt

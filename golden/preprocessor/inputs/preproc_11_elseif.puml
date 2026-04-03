@@ -1,0 +1,11 @@
+@startuml
+!define MSG_TYPE Request
+
+!if MSG_TYPE == "Request"
+Alice -> Bob : Sending a Request
+!elseif MSG_TYPE == "Response"
+Bob -> Alice : Sending a Response
+!else
+Alice -> Bob : Unknown message type
+!endif
+@enduml

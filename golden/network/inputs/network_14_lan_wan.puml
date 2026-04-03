@@ -1,0 +1,36 @@
+@startuml lan_wan_topology
+nwdiag {
+  network wan_core {
+    address = "172.31.0.0/16"
+    
+    core_router01 [address = "172.31.0.1"]
+    core_router02 [address = "172.31.0.2"]
+  }
+  
+  network campus_lan_1 {
+    address = "192.168.10.0/24"
+    
+    core_router01 [address = "192.168.10.1"]
+    distribution_switch [address = "192.168.10.2"]
+    access_switch01 [address = "192.168.10.3"]
+    access_switch02 [address = "192.168.10.4"]
+  }
+  
+  network campus_lan_2 {
+    address = "192.168.20.0/24"
+    
+    core_router02 [address = "192.168.20.1"]
+    distribution_switch_2 [address = "192.168.20.2"]
+    wireless_controller [address = "192.168.20.10"]
+  }
+  
+  network data_center_lan {
+    address = "10.10.0.0/24"
+    
+    core_router01 [address = "10.10.0.1"]
+    core_router02 [address = "10.10.0.2"]
+    server_farm_switch [address = "10.10.0.10"]
+    storage_switch [address = "10.10.0.11"]
+  }
+}
+@enduml

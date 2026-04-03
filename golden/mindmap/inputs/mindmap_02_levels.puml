@@ -1,0 +1,13 @@
+@startmindmap
+* Root Topic
+** Level 2 - A
+*** Level 3 - A1
+*** Level 3 - A2
+**** Level 4 - A2a
+**** Level 4 - A2b
+** Level 2 - B
+*** Level 3 - B1
+*** Level 3 - B2
+** Level 2 - C
+*** Level 3 - C1
+@endmindmap

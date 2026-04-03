@@ -1,0 +1,10 @@
+@startuml
+!define OUTER
+!ifdef OUTER
+Alice -> Bob : First level
+!define INNER
+!ifdef INNER
+Bob -> Charlie : Second level
+!endif
+!endif
+@enduml

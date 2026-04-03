@@ -1,0 +1,4 @@
+@startuml
+A -> B: Request
+B --> A: Response
+@enduml

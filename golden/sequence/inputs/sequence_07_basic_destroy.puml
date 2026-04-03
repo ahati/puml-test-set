@@ -1,0 +1,4 @@
+@startuml
+A -> B: destroy
+B -x A: final
+@enduml

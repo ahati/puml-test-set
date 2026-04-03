@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor Customer
+actor BankStaff
+rectangle "Banking System" {
+  usecase "Login" as UC1
+  usecase "View Balance" as UC2
+  usecase "Transfer Money" as UC3
+  usecase "Approve Loan" as UC4
+}
+Customer --> UC1
+Customer --> UC2
+Customer --> UC3
+BankStaff --> UC1
+BankStaff --> UC4
+@enduml

@@ -1,0 +1,6 @@
+@startuml
+Alice -> Bob: Request
+box "Service Box"
+Alice -> Bob: Inside box
+endbox
+@enduml

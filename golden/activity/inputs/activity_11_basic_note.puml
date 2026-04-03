@@ -1,0 +1,8 @@
+@startuml
+start
+note
+    This is a note
+end note
+:Action;
+stop
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+actor Client
+node "Load Balancer" as LB
+node "Server 1" as S1
+node "Server 2" as S2
+node "Server 3" as S3
+Client --> LB
+LB --> S1
+LB --> S2
+LB --> S3
+@enduml

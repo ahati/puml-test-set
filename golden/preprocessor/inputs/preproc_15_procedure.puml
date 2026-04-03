@@ -1,0 +1,6 @@
+@startuml
+!procedure $message($from, $to)
+  $from -> $to: Hello
+!endprocedure
+$message(Alice, Bob)
+@enduml

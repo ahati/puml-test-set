@@ -1,0 +1,13 @@
+@startuml
+object "Factory" as f {
+  type = "ProductFactory"
+}
+object "Product" as p1 {
+  id = 1
+}
+object "Product" as p2 {
+  id = 2
+}
+f ..> p1 : creates
+f ..> p2 : creates
+@enduml

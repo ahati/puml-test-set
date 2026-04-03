@@ -1,0 +1,7 @@
+@startuml
+enum Status {
+    ACTIVE
+    INACTIVE
+    PENDING
+}
+@enduml

@@ -1,0 +1,5 @@
+@startuml
+!if true
+Alice -> Bob : This should appear
+!endif
+@enduml

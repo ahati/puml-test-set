@@ -1,0 +1,12 @@
+@startuml
+timing: Client Server Database
+
+Client => Server : Request
+activate Server
+Server => Database : Query
+activate Database
+Database => Server : Result
+deactivate Database
+Server => Client : Response
+deactivate Server
+@enduml

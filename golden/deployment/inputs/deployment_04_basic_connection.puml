@@ -1,0 +1,5 @@
+@startuml
+node "Server1" as S1
+node "Server2" as S2
+S1 --> S2
+@enduml

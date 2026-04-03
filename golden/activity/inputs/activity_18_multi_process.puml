@@ -1,0 +1,11 @@
+@startuml
+start
+fork
+  :Process A;
+fork again
+  :Process B;
+fork again
+  :Process C;
+end fork
+stop
+@enduml

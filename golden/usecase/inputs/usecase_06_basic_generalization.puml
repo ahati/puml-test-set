@@ -1,0 +1,5 @@
+@startuml
+actor "Admin User" as Admin
+actor "Regular User" as User
+User <|-- Admin
+@enduml

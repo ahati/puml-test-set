@@ -1,0 +1,6 @@
+@startuml
+group Colored #LightBlue
+Alice -> Bob: Hello
+Bob --> Alice: Hi
+end
+@enduml

@@ -1,0 +1,16 @@
+@startuml
+actor Developer
+node "Kubernetes Cluster" {
+  node "Ingress"
+  node "Service A" as SA
+  node "Service B" as SB
+  node "Pod 1"
+  node "Pod 2"
+  database "ConfigMap"
+}
+Developer --> Ingress
+Ingress --> SA
+Ingress --> SB
+SA --> Pod 1
+SB --> Pod 2
+@enduml

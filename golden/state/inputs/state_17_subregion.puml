@@ -1,0 +1,8 @@
+@startuml
+state Active {
+  [*] --> State1
+  State1 --> State2
+  State2 --> [*]
+}
+[*] --> Active
+@enduml

@@ -1,0 +1,178 @@
+@startyaml
+# Enterprise Application Configuration
+
+organization:
+  name: Acme Corporation
+  id: org-12345
+  created_at: "2024-01-15T00:00:00Z"
+  settings:
+    timezone: America/New_York
+    currency: USD
+    locale: en_US
+
+infrastructure:
+  cloud_provider: aws
+  region: us-east-1
+  accounts:
+    production:
+      account_id: "123456789012"
+      role_arn: arn:aws:iam::123456789012:role/OrganizationAccountAccessRole
+    development:
+      account_id: "098765432109"
+      role_arn: arn:aws:iam::098765432109:role/OrganizationAccountAccessRole
+
+  networking:
+    vpcs:
+      - name: production-vpc
+        cidr: 10.0.0.0/16
+        subnets:
+          - name: public-a
+            cidr: 10.0.0.0/20
+            az: us-east-1a
+            type: public
+          - name: public-b
+            cidr: 10.0.16.0/20
+            az: us-east-1b
+            type: public
+          - name: private-a
+            cidr: 10.0.128.0/20
+            az: us-east-1a
+            type: private
+          - name: private-b
+            cidr: 10.0.144.0/20
+            az: us-east-1b
+            type: private
+    nat_gateways:
+      - subnet: public-a
+        elastic_ip: eip-001
+      - subnet: public-b
+        elastic_ip: eip-002
+
+applications:
+  - name: customer-portal
+    type: web-application
+    repository: github.com/acme/customer-portal
+    environments:
+      - name: production
+        url: https://portal.acme.com
+        replicas: 5
+        config:
+          cpu: 1000m
+          memory: 2Gi
+          autoscaling:
+            enabled: true
+            min_replicas: 3
+            max_replicas: 20
+            target_cpu_utilization: 70
+        dependencies:
+          - customer-db
+          - redis-cache
+          - elasticsearch
+
+      - name: staging
+        url: https://portal-staging.acme.com
+        replicas: 2
+        config:
+          cpu: 500m
+          memory: 1Gi
+        dependencies:
+          - customer-db-staging
+          - redis-cache-staging
+
+    integrations:
+      - name: auth-service
+        type: oauth2
+        endpoint: https://auth.acme.com
+      - name: payment-gateway
+        type: rest-api
+        endpoint: https://payments.acme.com/api
+      - name: notification-service
+        type: message-queue
+        endpoint: sns://notifications
+
+data_stores:
+  - name: customer-db
+    type: postgresql
+    engine: aurora-postgresql
+    version: "14.7"
+    cluster:
+      instances: 3
+      instance_class: db.r6g.xlarge
+      storage: 100
+    backup:
+      retention_days: 30
+      encryption: true
+    replication:
+      enabled: true
+      read_replicas: 2
+
+  - name: redis-cache
+    type: redis
+    engine: elasticache
+    node_type: cache.r6g.large
+    num_nodes: 3
+    encryption:
+      at_rest: true
+      in_transit: true
+
+  - name: elasticsearch
+    type: elasticsearch
+    engine: opensearch
+    version: "2.5"
+    instance_type: r6g.large.search
+    instance_count: 3
+    dedicated_master: true
+    zone_awareness: true
+
+monitoring:
+  provider: datadog
+  config:
+    api_key: ${DATADOG_API_KEY}
+    app_key: ${DATADOG_APP_KEY}
+    site: datadoghq.com
+  
+  dashboards:
+    - name: Application Overview
+      widgets:
+        - type: timeseries
+          title: Request Rate
+          query: avg:trace.http.request{service:customer-portal}
+        - type: timeseries
+          title: Error Rate
+          query: avg:trace.http.errors{service:customer-portal}
+        - type: query_value
+          title: Active Users
+          query: sum:app.users.active{service:customer-portal}
+
+  alerts:
+    - name: High Error Rate
+      query: sum:trace.http.errors{service:customer-portal}.as_rate()
+      threshold: 10
+      notify:
+        - slack:devops-alerts
+        - pagerduty:engineering
+
+security:
+  secrets_manager: aws-secrets-manager
+  secrets:
+    - name: database-credentials
+      type: database
+      rotation: 30d
+    - name: api-keys
+      type: api-key
+      rotation: 90d
+    - name: jwt-signing-key
+      type: asymmetric-key
+      rotation: 180d
+
+  compliance:
+    frameworks:
+      - SOC2
+      - PCI-DSS
+      - GDPR
+    audits:
+      - name: Annual Security Review
+        schedule: annual
+      - name: Quarterly Access Review
+        schedule: quarterly
+@endyaml

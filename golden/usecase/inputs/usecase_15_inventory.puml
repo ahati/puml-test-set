@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Manager
+actor Warehouse
+rectangle "Inventory System" {
+  usecase "Add Product" as UC1
+  usecase "Update Stock" as UC2
+  usecase "Generate Report" as UC3
+  usecase "Receive Shipment" as UC4
+}
+Manager --> UC1
+Manager --> UC3
+Warehouse --> UC2
+Warehouse --> UC4
+@enduml

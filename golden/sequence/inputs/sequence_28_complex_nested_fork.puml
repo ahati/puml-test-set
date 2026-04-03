@@ -1,0 +1,23 @@
+@startuml
+title Parallel Processing Flow
+participant "Main" as M
+participant "Worker1" as W1
+participant "Worker2" as W2
+participant "Coordinator" as C
+
+M -> C: Start Processing
+activate C
+fork
+C -> W1: Task A
+activate W1
+W1 --> C: Result A
+deactivate W1
+fork again
+C -> W2: Task B
+activate W2
+W2 --> C: Result B
+deactivate W2
+fork end
+C -> M: Complete
+deactivate C
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+!$users = ["Alice", "Bob", "Carol"]
+!function $greet($from, $to)
+  $from -> $to: Hello
+!endfunction
+!foreach $user in $users
+  participant $user
+!endfor
+$greet(Alice, Bob)
+@enduml

@@ -1,0 +1,6 @@
+@startuml
+A -> B: Message
+...
+...
+B --> A: Delayed response
+@enduml

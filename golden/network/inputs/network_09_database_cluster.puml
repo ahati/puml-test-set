@@ -1,0 +1,36 @@
+@startuml database_cluster
+nwdiag {
+  network app_network {
+    address = "10.0.1.0/24"
+    
+    app01 [address = "10.0.1.10"]
+    app02 [address = "10.0.1.11"]
+    db_proxy [address = "10.0.1.50"]
+  }
+  
+  network db_cluster {
+    address = "10.0.2.0/24"
+    
+    db_proxy [address = "10.0.2.1"]
+    
+    group primary {
+      db_primary [address = "10.0.2.10"]
+    }
+    
+    group replicas {
+      db_replica01 [address = "10.0.2.11"]
+      db_replica02 [address = "10.0.2.12"]
+      db_replica03 [address = "10.0.2.13"]
+    }
+  }
+  
+  network storage {
+    address = "10.0.3.0/24"
+    
+    db_primary [address = "10.0.3.10"]
+    db_replica01 [address = "10.0.3.11"]
+    db_replica02 [address = "10.0.3.12"]
+    san01 [address = "10.0.3.100"]
+  }
+}
+@enduml

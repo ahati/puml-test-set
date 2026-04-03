@@ -1,0 +1,23 @@
+@startmindmap
+* Team Meeting Notes
+** Date: 2024-01-15
+** Attendees
+*** Alice (Lead)
+*** Bob (Dev)
+*** Carol (QA)
+*** Dave (Design)
+** Agenda Items
+*** Sprint Review
+**** Completed: 15 points
+**** Carryover: 5 points
+*** Blockers
+**** API delay
+**** Design feedback pending
+** Action Items
+*** Bob: Fix API integration
+*** Carol: Update test cases
+*** Dave: Finalize mockups
+** Next Meeting
+*** Date: 2024-01-22
+*** Focus: Release planning
+@endmindmap

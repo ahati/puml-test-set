@@ -1,0 +1,7 @@
+@startuml
+!$i = 0
+!while $i < 3
+  participant User_$i
+  !$i = $i + 1
+!endwhile
+@enduml

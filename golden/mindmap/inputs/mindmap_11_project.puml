@@ -1,0 +1,26 @@
+@startmindmap
+* Project Alpha
+** Planning Phase
+*** Requirements Gathering
+**** User Stories
+**** Technical Specs
+*** Timeline
+**** Milestone 1
+**** Milestone 2
+**** Milestone 3
+** Development Phase
+*** Frontend
+**** UI Design
+**** Implementation
+*** Backend
+**** API Development
+**** Database Design
+** Testing Phase
+*** Unit Tests
+*** Integration Tests
+*** User Acceptance
+** Deployment
+*** Staging
+*** Production
+*** Monitoring
+@endmindmap

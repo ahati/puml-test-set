@@ -1,0 +1,14 @@
+@startuml
+robust "Request" as REQ
+robust "Grant" as GNT
+robust "Transfer" as XFER
+@0
+REQ is low
+GNT is low
+XFER is idle
+@10
+REQ is high
+@20
+GNT is high
+XFER is active
+@enduml

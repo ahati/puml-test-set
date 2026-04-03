@@ -1,0 +1,41 @@
+@startuml kubernetes_network
+nwdiag {
+  network node_network {
+    address = "10.0.0.0/24"
+    
+    master01 [address = "10.0.0.1"]
+    master02 [address = "10.0.0.2"]
+    master03 [address = "10.0.0.3"]
+    worker01 [address = "10.0.0.10"]
+    worker02 [address = "10.0.0.11"]
+    worker03 [address = "10.0.0.12"]
+  }
+  
+  network pod_network {
+    address = "10.244.0.0/16"
+    
+    worker01 [address = "10.244.1.0/24"]
+    worker02 [address = "10.244.2.0/24"]
+    worker03 [address = "10.244.3.0/24"]
+    
+    group frontend_pods {
+      nginx_pod01 [address = "10.244.1.10"]
+      nginx_pod02 [address = "10.244.2.10"]
+    }
+    
+    group backend_pods {
+      api_pod01 [address = "10.244.1.20"]
+      api_pod02 [address = "10.244.2.20"]
+    }
+  }
+  
+  network service_network {
+    address = "10.96.0.0/12"
+    
+    kubernetes_api [address = "10.96.0.1"]
+    nginx_service [address = "10.96.100.1"]
+    api_service [address = "10.96.100.2"]
+    db_service [address = "10.96.100.3"]
+  }
+}
+@enduml

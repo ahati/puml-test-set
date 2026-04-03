@@ -1,0 +1,9 @@
+@startuml
+!define SHOW_EXTRA
+title Conditional Test
+!ifdef SHOW_EXTRA
+Alice -> Bob : Extra message
+!else
+Alice -> Bob : No extra
+!endif
+@enduml

@@ -1,0 +1,8 @@
+@startuml
+state Active {
+  entry / entryAction()
+  exit / exitAction()
+}
+[*] --> Active
+Active --> [*]
+@enduml

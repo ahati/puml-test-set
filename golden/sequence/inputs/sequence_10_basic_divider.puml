@@ -1,0 +1,7 @@
+@startuml
+Alice -> Bob: Hello
+== Authentication ==
+Bob --> Alice: Token
+== Request ==
+Alice -> Bob: Request
+@enduml

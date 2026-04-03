@@ -1,0 +1,6 @@
+@startuml
+Alice -> Bob: Request
+opt Optional
+Bob --> Alice: Extra info
+end
+@enduml

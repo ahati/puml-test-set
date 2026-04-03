@@ -1,0 +1,6 @@
+@startuml
+component "MyComponent" {
+    port port1
+    port port2
+}
+@enduml

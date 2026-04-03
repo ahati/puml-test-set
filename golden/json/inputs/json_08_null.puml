@@ -1,0 +1,13 @@
+@startjson
+{
+  "id": 1,
+  "name": "User",
+  "email": null,
+  "phone": null,
+  "profile": {
+    "avatar": null,
+    "bio": "Hello world",
+    "website": null
+  }
+}
+@endjson

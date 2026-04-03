@@ -1,0 +1,6 @@
+@startuml
+class Person {
+    - name: String
+    - age: int
+}
+@enduml

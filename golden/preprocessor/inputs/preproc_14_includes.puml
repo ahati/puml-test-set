@@ -1,0 +1,4 @@
+@startuml
+!include includes/common.puml
+Alice -> Bob: Hello
+@enduml

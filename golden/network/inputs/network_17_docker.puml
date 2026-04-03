@@ -1,0 +1,45 @@
+@startuml docker_network
+nwdiag {
+  network bridge_network {
+    address = "172.17.0.0/16"
+    
+    docker_host [address = "172.17.0.1"]
+    container01 [address = "172.17.0.2"]
+    container02 [address = "172.17.0.3"]
+  }
+  
+  network frontend_net {
+    address = "172.18.0.0/24"
+    
+    docker_host [address = "172.18.0.1"]
+    
+    group frontend_stack {
+      nginx_proxy [address = "172.18.0.10"]
+      react_app [address = "172.18.0.11"]
+    }
+  }
+  
+  network backend_net {
+    address = "172.19.0.0/24"
+    
+    docker_host [address = "172.19.0.1"]
+    
+    group backend_stack {
+      api_server [address = "172.19.0.10"]
+      worker_service [address = "172.19.0.11"]
+      redis_cache [address = "172.19.0.20"]
+    }
+  }
+  
+  network database_net {
+    address = "172.20.0.0/24"
+    
+    docker_host [address = "172.20.0.1"]
+    
+    group database_stack {
+      postgres_db [address = "172.20.0.10"]
+      mongo_db [address = "172.20.0.11"]
+    }
+  }
+}
+@enduml

@@ -1,0 +1,5 @@
+@startuml
+[*] --> Idle
+Idle --> Processing : validate [is valid]
+Idle --> Error : validate [is invalid]
+@enduml

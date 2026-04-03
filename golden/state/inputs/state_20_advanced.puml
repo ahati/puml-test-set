@@ -1,0 +1,9 @@
+@startuml
+state Active {
+  [*] --> Running
+  Running --> Paused : pause
+  Paused --> Running : resume
+  Running --> [*] : stop
+}
+[*] --> Active : start
+@enduml

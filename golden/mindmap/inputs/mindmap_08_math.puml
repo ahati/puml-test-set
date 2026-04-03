@@ -1,0 +1,16 @@
+@startmindmap
+* Mathematics
+** Algebra
+*** $x^2 + y^2 = z^2$
+*** $a^2 - b^2 = (a+b)(a-b)$
+*** $e = mc^2$
+** Calculus
+*** $\int_0^\infty e^{-x} dx = 1$
+*** $\frac{d}{dx}x^n = nx^{n-1}$
+** Geometry
+*** $A = \pi r^2$
+*** $V = \frac{4}{3}\pi r^3$
+** Statistics
+*** $\bar{x} = \frac{1}{n}\sum_{i=1}^{n}x_i$
+*** $\sigma^2 = \frac{1}{n}\sum(x_i - \mu)^2$
+@endmindmap

@@ -1,0 +1,28 @@
+@startuml load_balancer
+nwdiag {
+  network external {
+    address = "203.0.113.0/24"
+    
+    load_balancer [address = "203.0.113.10"]
+  }
+  
+  network web_tier {
+    address = "192.168.1.0/24"
+    
+    load_balancer [address = "192.168.1.1"]
+    web01 [address = "192.168.1.10"]
+    web02 [address = "192.168.1.11"]
+    web03 [address = "192.168.1.12"]
+  }
+  
+  network app_tier {
+    address = "192.168.2.0/24"
+    
+    web01 [address = "192.168.2.10"]
+    web02 [address = "192.168.2.11"]
+    web03 [address = "192.168.2.12"]
+    app01 [address = "192.168.2.20"]
+    app02 [address = "192.168.2.21"]
+  }
+}
+@enduml

@@ -1,0 +1,9 @@
+@startuml
+actor User
+node "Application" as App
+node "Cache Layer" as Cache
+database "Database" as DB
+User --> App
+App --> Cache
+Cache --> DB
+@enduml

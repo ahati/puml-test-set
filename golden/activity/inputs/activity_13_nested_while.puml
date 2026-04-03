@@ -1,0 +1,9 @@
+@startuml
+start
+while (Condition 1?)
+  while (Condition 2?)
+    :Action A;
+  endwhile
+endwhile
+stop
+@enduml

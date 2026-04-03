@@ -1,0 +1,9 @@
+@startuml
+component [Client]
+component [Cache Layer]
+component [Application]
+component [Database]
+[Client] --> [Cache Layer]
+[Cache Layer] --> [Application] : miss
+[Application] --> [Database]
+@enduml

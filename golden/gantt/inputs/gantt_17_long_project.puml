@@ -1,0 +1,25 @@
+@startgantt
+project starts 2024-01-01
+[Q1 Planning] lasts 90 days
+[Sprint 1] lasts 14 days
+[Sprint 1] starts 2024-01-01
+[Sprint 2] lasts 14 days
+[Sprint 2] starts at [Sprint 1]'s end
+[Sprint 3] lasts 14 days
+[Sprint 3] starts at [Sprint 2]'s end
+[Sprint 4] lasts 14 days
+[Sprint 4] starts at [Sprint 3]'s end
+[Sprint 5] lasts 14 days
+[Sprint 5] starts at [Sprint 4]'s end
+[Sprint 6] lasts 14 days
+[Sprint 6] starts at [Sprint 5]'s end
+[Q1 Review] happens at [Sprint 6]'s end
+[Q2 Development] lasts 90 days
+[Q2 Development] starts at [Sprint 6]'s end
+[Mid-Year Release] happens 2024-06-30
+[Q3 Enhancement] lasts 90 days
+[Q3 Enhancement] starts 2024-07-01
+[Q4 Finalization] lasts 90 days
+[Q4 Finalization] starts 2024-10-01
+[Year-End Release] happens 2024-12-31
+@endgantt

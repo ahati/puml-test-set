@@ -1,0 +1,14 @@
+@startjson
+{
+  "status": "success",
+  "code": 200,
+  "data": {
+    "users": [
+      {"id": 1, "name": "John"},
+      {"id": 2, "name": "Jane"}
+    ],
+    "total": 2
+  },
+  "timestamp": "2024-01-15T10:30:00Z"
+}
+@endjson

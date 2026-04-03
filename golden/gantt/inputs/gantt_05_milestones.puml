@@ -1,0 +1,8 @@
+@startgantt
+[Project Start] happens 2024-01-01
+[Phase 1] lasts 14 days
+[Milestone 1] happens at [Phase 1]'s end
+[Phase 2] lasts 21 days
+[Phase 2] starts at [Phase 1]'s end
+[Project Complete] happens at [Phase 2]'s end
+@endgantt

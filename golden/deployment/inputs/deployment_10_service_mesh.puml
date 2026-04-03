@@ -1,0 +1,14 @@
+@startuml
+actor User
+node "Service Mesh" {
+  node "Envoy Proxy" as EP
+  node "Service A" as SA
+  node "Service B" as SB
+  node "Control Plane"
+}
+User --> EP
+EP --> SA
+SA --> EP
+EP --> SB
+Control Plane --> EP
+@enduml

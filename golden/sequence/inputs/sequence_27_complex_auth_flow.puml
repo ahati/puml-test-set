@@ -1,0 +1,17 @@
+@startuml
+title OAuth Authentication Flow
+participant "Client" as C
+participant "Authorization Server" as AS
+participant "Resource Server" as RS
+
+C -> AS: Request Authorization
+AS --> C: Authorization Code
+C -> AS: Exchange Code
+alt successful
+AS --> C: Access Token
+C -> RS: Request Resource
+RS --> C: Protected Resource
+else failed
+AS --> C: Error
+end
+@enduml

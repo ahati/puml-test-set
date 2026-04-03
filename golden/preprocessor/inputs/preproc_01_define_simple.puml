@@ -1,0 +1,4 @@
+@startuml
+!define MY_NAME Alice
+$MY_NAME -> Bob : Hello
+@enduml

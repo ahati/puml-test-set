@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor Customer
+actor Chef
+actor Waiter
+rectangle "Restaurant System" {
+  usecase "Place Order" as UC1
+  usecase "View Menu" as UC2
+  usecase "Prepare Order" as UC3
+  usecase "Serve Order" as UC4
+}
+Customer --> UC1
+Customer --> UC2
+Chef --> UC3
+Waiter --> UC4
+@enduml

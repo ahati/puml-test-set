@@ -1,0 +1,4 @@
+@startuml
+A -> B: create
+B <-- A: created
+@enduml

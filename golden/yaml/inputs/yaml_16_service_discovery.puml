@@ -1,0 +1,67 @@
+@startyaml
+service_discovery:
+  provider: consul
+  config:
+    host: consul.service.consul
+    port: 8500
+    scheme: https
+    token: ${CONSUL_TOKEN}
+    tls:
+      enabled: true
+      ca_cert: /etc/consul/ca.crt
+      client_cert: /etc/consul/client.crt
+      client_key: /etc/consul/client.key
+
+services:
+  - name: api-gateway
+    id: api-gateway-1
+    address: 10.0.1.10
+    port: 8080
+    tags:
+      - api
+      - gateway
+      - v2
+    meta:
+      version: 2.1.0
+      environment: production
+    check:
+      id: api-gateway-health
+      name: HTTP Health Check
+      http: http://10.0.1.10:8080/health
+      interval: 10s
+      timeout: 5s
+      deregister_after: 5m
+
+  - name: user-service
+    id: user-service-1
+    address: 10.0.2.10
+    port: 8081
+    tags:
+      - users
+      - auth
+    meta:
+      version: 1.5.0
+    check:
+      id: user-service-health
+      grpc: 10.0.2.10:8081
+      interval: 15s
+
+  - name: order-service
+    id: order-service-1
+    address: 10.0.3.10
+    port: 8082
+    tags:
+      - orders
+      - transactions
+    check:
+      tcp: 10.0.3.10:8082
+      interval: 20s
+
+load_balancing:
+  strategy: round_robin
+  health_check:
+    enabled: true
+    interval: 30s
+    unhealthy_threshold: 3
+    healthy_threshold: 2
+@endyaml

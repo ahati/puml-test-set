@@ -1,0 +1,12 @@
+@startuml
+start
+:Step 1;
+if (Success?)
+  :Step 2;
+  detach
+else
+  :Backtrack;
+  stop
+endif
+stop
+@enduml

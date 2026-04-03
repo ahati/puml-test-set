@@ -1,0 +1,5 @@
+@startuml
+interface MyInterface
+component "MyComponent" as C
+C requires MyInterface
+@enduml

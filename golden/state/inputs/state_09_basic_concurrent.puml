@@ -1,0 +1,6 @@
+@startuml
+state ConcurrentState {
+    state "State A1" as SA1
+    state "State A2" as SA2
+}
+@enduml

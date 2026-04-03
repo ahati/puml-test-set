@@ -1,0 +1,5 @@
+@startuml
+class Client
+class Service
+Client ..> Service
+@enduml

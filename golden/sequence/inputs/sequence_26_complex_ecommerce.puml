@@ -1,0 +1,25 @@
+@startuml
+title E-Commerce Order Flow
+participant "Client" as C
+participant "OrderService" as O
+participant "PaymentService" as P
+participant "InventoryService" as I
+participant "ShippingService" as S
+
+C -> O: Place Order
+activate O
+O -> I: Check Stock
+activate I
+I --> O: Stock OK
+deactivate I
+O -> P: Process Payment
+activate P
+P --> O: Payment OK
+deactivate P
+O -> S: Ship Order
+activate S
+S --> O: Shipped
+deactivate S
+O --> C: Order Complete
+deactivate O
+@enduml

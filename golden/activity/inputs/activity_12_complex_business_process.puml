@@ -1,0 +1,28 @@
+@startuml
+title Business Process
+
+start
+:Receive Order;
+partition "Validation" {
+    if (Valid Order?) then (yes)
+        :Check Inventory;
+    else (no)
+        :Reject Order;
+        stop
+    endif
+}
+partition "Processing" {
+    :Prepare Items;
+    fork
+        :Process Payment;
+    fork again
+        :Pack Items;
+    fork end
+    join
+}
+partition "Shipping" {
+    :Ship Order;
+}
+:Send Confirmation;
+stop
+@enduml

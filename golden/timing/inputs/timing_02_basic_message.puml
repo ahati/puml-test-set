@@ -1,0 +1,4 @@
+@startuml
+timing: A B
+A => B : Message
+@enduml

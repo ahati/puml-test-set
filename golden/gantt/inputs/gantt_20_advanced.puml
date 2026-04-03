@@ -1,0 +1,46 @@
+@startgantt
+project starts 2024-01-01
+title E-Commerce Platform Development
+[Project Initiation] lasts 5 days
+[Project Initiation] is colored in navy
+note bottom
+  Stakeholder meetings
+  and requirements gathering
+end note
+[Technical Architecture] lasts 14 days
+[Technical Architecture] starts at [Project Initiation]'s end
+[Technical Architecture] is colored in navy
+[Database Design] lasts 10 days
+[Database Design] starts at [Project Initiation]'s end
+[Database Design] is colored in teal
+[API Design] lasts 10 days
+[API Design] starts at [Technical Architecture]'s end
+[API Design] is colored in teal
+[Backend Development] lasts 30 days
+[Backend Development] starts at [API Design]'s end
+[Backend Development] is colored in green
+[Backend Development] is 75% completed
+[Frontend Development] lasts 35 days
+[Frontend Development] starts at [Technical Architecture]'s end
+[Frontend Development] is colored in green
+[Frontend Development] is 50% completed
+[Payment Integration] lasts 14 days
+[Payment Integration] starts at [Backend Development]'s end
+[Payment Integration] is colored in orange
+[Security Audit] lasts 7 days
+[Security Audit] starts at [Payment Integration]'s end
+[Security Audit] is colored in red
+[Performance Testing] lasts 5 days
+[Performance Testing] starts at [Frontend Development]'s end
+[Performance Testing] is colored in red
+[UAT Testing] lasts 10 days
+[UAT Testing] starts at [Security Audit]'s end
+[UAT Testing] is colored in purple
+[Go-Live Preparation] lasts 5 days
+[Go-Live Preparation] starts at [UAT Testing]'s end
+[Go-Live Preparation] is colored in navy
+[Launch] happens at [Go-Live Preparation]'s end
+[Post-Launch Support] lasts 14 days
+[Post-Launch Support] starts at [Go-Live Preparation]'s end
+[Post-Launch Support] is colored in gray
+@endgantt

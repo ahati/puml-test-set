@@ -1,0 +1,4 @@
+@startuml
+class MyClass
+note top of MyClass: This is a note
+@enduml

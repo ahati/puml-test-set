@@ -1,0 +1,10 @@
+@startuml
+left to right direction
+system System {
+    usecase "Login" as UC1
+    usecase "Logout" as UC2
+}
+actor User
+User --> UC1
+User --> UC2
+@enduml

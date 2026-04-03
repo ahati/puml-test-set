@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Employee
+actor HR
+rectangle "HR System" {
+  usecase "Request Leave" as UC1
+  usecase "View Payslip" as UC2
+  usecase "Approve Leave" as UC3
+  usecase "Manage Employees" as UC4
+}
+Employee --> UC1
+Employee --> UC2
+HR --> UC3
+HR --> UC4
+@enduml

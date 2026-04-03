@@ -1,0 +1,11 @@
+@startuml
+actor Client
+node "Service Registry" as SR
+node "Service A" as SA
+node "Service B" as SB
+Client --> SR
+SR --> SA
+SR --> SB
+SA ..> SR : register
+SB ..> SR : register
+@enduml

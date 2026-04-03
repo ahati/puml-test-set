@@ -1,0 +1,12 @@
+@startuml
+start
+switch (Type?)
+case (A)
+  :Process A;
+case (B)
+  :Process B;
+case (C)
+  :Process C;
+endswitch
+stop
+@enduml

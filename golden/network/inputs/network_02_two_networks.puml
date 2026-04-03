@@ -1,0 +1,16 @@
+@startuml two_networks
+nwdiag {
+  network dmz {
+    address = "192.168.1.0/24"
+    
+    web_server [address = "192.168.1.10"]
+  }
+  
+  network internal {
+    address = "10.0.0.0/24"
+    
+    db_server [address = "10.0.0.5"]
+    app_server [address = "10.0.0.10"]
+  }
+}
+@enduml

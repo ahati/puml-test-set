@@ -1,0 +1,7 @@
+@startgantt
+[Requirements Analysis] lasts 10 days
+[Design Phase] lasts 14 days
+[Development] lasts 21 days
+[Testing] lasts 7 days
+[Deployment] lasts 3 days
+@endgantt

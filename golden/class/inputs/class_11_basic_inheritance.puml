@@ -1,0 +1,5 @@
+@startuml
+class Parent
+class Child
+Child --|> Parent
+@enduml

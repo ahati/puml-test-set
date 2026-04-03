@@ -1,0 +1,5 @@
+@startuml
+state "Active State" as AS
+[*] --> AS
+AS --> [*]
+@enduml

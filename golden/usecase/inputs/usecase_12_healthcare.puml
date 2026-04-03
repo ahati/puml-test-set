@@ -1,0 +1,17 @@
+@startuml
+left to right direction
+actor Patient
+actor Doctor
+actor Nurse
+rectangle "Healthcare System" {
+  usecase "Book Appointment" as UC1
+  usecase "View Records" as UC2
+  usecase "Prescribe Medication" as UC3
+  usecase "Update Vitals" as UC4
+}
+Patient --> UC1
+Doctor --> UC2
+Doctor --> UC3
+Nurse --> UC2
+Nurse --> UC4
+@enduml

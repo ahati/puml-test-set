@@ -1,0 +1,9 @@
+@startuml
+fork
+    :Task A;
+fork again
+    :Task B;
+fork end
+join
+:Continue;
+@enduml

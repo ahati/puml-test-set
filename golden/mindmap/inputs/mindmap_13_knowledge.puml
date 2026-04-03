@@ -1,0 +1,29 @@
+@startmindmap
+* Machine Learning
+** Supervised Learning
+*** Classification
+**** Binary Classification
+**** Multi-class Classification
+*** Regression
+**** Linear Regression
+**** Polynomial Regression
+** Unsupervised Learning
+*** Clustering
+**** K-Means
+**** Hierarchical
+*** Dimensionality Reduction
+**** PCA
+**** t-SNE
+** Deep Learning
+*** Neural Networks
+**** CNN
+**** RNN
+**** Transformers
+*** Frameworks
+**** TensorFlow
+**** PyTorch
+** Applications
+*** Computer Vision
+*** Natural Language Processing
+*** Recommendation Systems
+@endmindmap

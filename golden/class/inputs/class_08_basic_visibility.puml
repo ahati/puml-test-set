@@ -1,0 +1,10 @@
+@startuml
+class Visibility {
+    + publicField
+    - privateField
+    # protectedField
+    ~ packageField
+    + publicMethod()
+    - privateMethod()
+}
+@enduml

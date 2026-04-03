@@ -1,0 +1,16 @@
+@startuml
+skinparam componentStyle uml2
+component [Web Client] <<React>>
+component [API Gateway] <<Kong>>
+component "User Service" <<Microservice>>
+component "Order Service" <<Microservice>>
+component [Message Queue] <<Kafka>>
+database "PostgreSQL" as DB
+[Web Client] --> [API Gateway] : HTTPS
+[API Gateway] --> [User Service] : gRPC
+[API Gateway] --> [Order Service] : REST
+[Order Service] --> [Message Queue]
+[Message Queue] --> [User Service]
+[User Service] --> DB
+[Order Service] --> DB
+@enduml

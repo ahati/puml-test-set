@@ -1,0 +1,5 @@
+@startuml
+title Authentication Sequence
+Alice -> Bob: Login
+Bob --> Alice: OK
+@enduml

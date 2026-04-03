@@ -1,0 +1,5 @@
+@startuml
+!define TEMP_VAR temp
+!undef TEMP_VAR
+Alice -> Bob : message
+@enduml

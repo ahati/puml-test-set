@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor User
+actor Agent
+rectangle "Travel Booking" {
+  usecase "Search Flights" as UC1
+  usecase "Book Flight" as UC2
+  usecase "Manage Booking" as UC3
+  usecase "Issue Ticket" as UC4
+}
+User --> UC1
+User --> UC2
+User --> UC3
+Agent --> UC4
+@enduml

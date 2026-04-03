@@ -1,0 +1,6 @@
+@startditaa
++----------+     +----------+     +----------+
+|  Client  |---->|  Server  |---->| Database |
+| cGRE     |     | cBLU     |     | cRED     |
++----------+     +----------+     +----------+
+@endditaa

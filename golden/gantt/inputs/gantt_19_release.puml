@@ -1,0 +1,25 @@
+@startgantt
+project starts 2024-04-01
+title Release 2.0 Schedule
+[Feature Freeze] happens 2024-04-01
+[Beta Development] lasts 21 days
+[Beta Release] happens at [Beta Development]'s end
+[Beta Testing] lasts 14 days
+[Beta Testing] starts at [Beta Development]'s end
+[Bug Fixing] lasts 7 days
+[Bug Fixing] starts at [Beta Testing]'s end
+[RC Development] lasts 5 days
+[RC Development] starts at [Bug Fixing]'s end
+[Release Candidate] happens at [RC Development]'s end
+[RC Testing] lasts 7 days
+[RC Testing] starts at [RC Development]'s end
+[Final Fixes] lasts 3 days
+[Final Fixes] starts at [RC Testing]'s end
+[Documentation Update] lasts 7 days
+[Marketing Preparation] lasts 14 days
+[Deployment Prep] lasts 2 days
+[Deployment Prep] starts at [Final Fixes]'s end
+[Production Deployment] happens at [Deployment Prep]'s end
+[Post-Release Monitoring] lasts 7 days
+[Post-Release Monitoring] starts at [Deployment Prep]'s end
+@endgantt

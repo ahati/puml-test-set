@@ -1,0 +1,34 @@
+@startuml vpn_setup
+nwdiag {
+  network corporate_wan {
+    address = "10.0.0.0/16"
+    
+    vpn_gateway [address = "10.0.0.1"]
+    firewall [address = "10.0.0.2"]
+  }
+  
+  network headquarters {
+    address = "192.168.1.0/24"
+    
+    vpn_gateway [address = "192.168.1.1"]
+    hq_server [address = "192.168.1.10"]
+    hq_workstation [address = "192.168.1.100"]
+  }
+  
+  network branch_office {
+    address = "192.168.2.0/24"
+    
+    branch_router [address = "192.168.2.1"]
+    branch_server [address = "192.168.2.10"]
+    branch_workstation [address = "192.168.2.100"]
+  }
+  
+  network remote_access {
+    address = "172.16.0.0/24"
+    
+    vpn_gateway [address = "172.16.0.1"]
+    branch_router [address = "172.16.0.2"]
+    remote_client [address = "172.16.0.50"]
+  }
+}
+@enduml

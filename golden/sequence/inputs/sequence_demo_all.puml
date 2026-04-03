@@ -1,0 +1,40 @@
+@startuml
+title PlantUML Rust - Complex Sequence Diagram Demo
+
+Alice -> Bob: Authentication Request
+Bob --> Alice: Authentication Accepted
+Alice -> Carol: Verify Token
+Carol --> Alice: Token Valid
+Bob -> Diana: Check Permissions
+Diana --> Bob: Permissions Granted
+Charlie -> Alice: Status Check
+Alice --> Charlie: System OK
+
+== Request Processing ==
+Alice -> Bob: Process Order #ID
+activate Bob
+Bob -> Eve: Validate Order
+activate Eve
+Eve --> Bob: Order Valid
+deactivate Eve
+Bob -> Frank: Calculate Total
+activate Frank
+Frank --> Bob: Total = $199.99
+deactivate Frank
+Bob --> Alice: Order Processed
+
+Alice <-- Bob: Order #12345 Confirmed
+
+Bob -> Alice: Generate Invoice
+Alice -> Bob: Invoice Generated
+Bob --> Alice: PDF Attached
+
+== Final Response ==
+Alice -> Bob: Complete Transaction
+Bob --> Alice: Transaction Complete
+deactivate Bob
+
+Charlie -> Bob: Cleanup Session
+Bob --> Charlie: Session Cleaned
+
+@enduml

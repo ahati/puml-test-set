@@ -1,0 +1,4 @@
+@startuml
+Alice -> Bob: Hello
+note right: This is a right note
+@enduml

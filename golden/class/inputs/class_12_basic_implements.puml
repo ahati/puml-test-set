@@ -1,0 +1,5 @@
+@startuml
+interface MyInterface
+class MyClass
+MyClass ..|> MyInterface
+@enduml

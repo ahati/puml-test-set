@@ -1,0 +1,5 @@
+@startuml
+object Order
+object Customer
+Order -- Customer
+@enduml

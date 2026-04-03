@@ -1,0 +1,13 @@
+@startuml
+object "Animal" as a {
+  name = "Generic"
+}
+object "Dog" as d {
+  breed = "Labrador"
+}
+object "Cat" as c {
+  color = "Black"
+}
+a <|-- d
+a <|-- c
+@enduml

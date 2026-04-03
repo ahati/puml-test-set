@@ -1,0 +1,11 @@
+@startuml
+component [Command Handler]
+component [Query Handler]
+component [Write Model]
+component [Read Model]
+component [Event Store]
+[Command Handler] --> [Write Model]
+[Write Model] --> [Event Store]
+[Event Store] --> [Read Model]
+[Query Handler] --> [Read Model]
+@enduml

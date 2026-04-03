@@ -1,0 +1,7 @@
+@startuml
+start
+#LightBlue:Colored Action 1;
+#Pink:Colored Action 2;
+#LightGreen:Colored Action 3;
+stop
+@enduml

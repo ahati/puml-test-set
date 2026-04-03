@@ -1,0 +1,34 @@
+@startmindmap
+* Product: Task Manager App
+** Core Features
+*** Task Management
+**** Create tasks
+**** Edit tasks
+**** Delete tasks
+**** Mark complete
+*** Categories
+**** Work
+**** Personal
+**** Shopping
+*** Due Dates
+**** Set reminders
+**** Recurring tasks
+** Premium Features
+*** Collaboration
+**** Share tasks
+**** Assign members
+*** Integrations
+**** Calendar sync
+**** Email notifications
+*** Analytics
+**** Productivity reports
+**** Time tracking
+** Technical
+*** Platforms
+**** iOS
+**** Android
+**** Web
+*** Backend
+**** Cloud storage
+**** Real-time sync
+@endmindmap

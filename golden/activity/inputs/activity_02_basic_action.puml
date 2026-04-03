@@ -1,0 +1,4 @@
+@startuml
+:Action 1;
+:Action 2;
+@enduml

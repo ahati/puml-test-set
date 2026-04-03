@@ -1,0 +1,5 @@
+@startuml
+state Active
+note right of Active : This is a note
+[*] --> Active
+@enduml

@@ -1,0 +1,5 @@
+@startuml
+[*] --> ChoiceState
+ChoiceState --> StateA : [condition1]
+ChoiceState --> StateB : [condition2]
+@enduml

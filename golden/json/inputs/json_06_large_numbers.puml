@@ -1,0 +1,10 @@
+@startjson
+{
+  "small": 42,
+  "negative": -999,
+  "large": 9876543210,
+  "float": 3.14159265358979,
+  "scientific": 1.23e+10,
+  "tiny": 0.00000001
+}
+@endjson

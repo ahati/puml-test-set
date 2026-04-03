@@ -1,0 +1,31 @@
+@startjson
+{
+  "catalog": {
+    "category": "Electronics",
+    "products": [
+      {
+        "sku": "ELEC-001",
+        "name": "Laptop",
+        "price": 999.99,
+        "in_stock": true,
+        "specs": {
+          "cpu": "Intel i7",
+          "ram": "16GB",
+          "storage": "512GB SSD"
+        }
+      },
+      {
+        "sku": "ELEC-002",
+        "name": "Phone",
+        "price": 699.99,
+        "in_stock": true,
+        "specs": {
+          "cpu": "Snapdragon 8",
+          "ram": "8GB",
+          "storage": "256GB"
+        }
+      }
+    ]
+  }
+}
+@endjson

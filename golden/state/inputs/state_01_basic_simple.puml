@@ -1,0 +1,4 @@
+@startuml
+[*] --> StateA
+StateA --> [*]
+@enduml

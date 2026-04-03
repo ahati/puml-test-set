@@ -1,0 +1,15 @@
+@startuml
+!define CLOUDNODE https://plantuml.com/
+actor User
+node "Cloud" {
+  node "Load Balancer"
+  node "Web Server 1"
+  node "Web Server 2"
+  node "Database"
+}
+User --> Load Balancer
+Load Balancer --> Web Server 1
+Load Balancer --> Web Server 2
+Web Server 1 --> Database
+Web Server 2 --> Database
+@enduml

@@ -1,0 +1,32 @@
+@startmindmap
+* Computer Science Fundamentals
+** Data Structures
+*** Arrays
+**** Static arrays
+**** Dynamic arrays
+*** Linked Lists
+**** Singly linked
+**** Doubly linked
+*** Trees
+**** Binary trees
+**** BST
+**** AVL trees
+*** Graphs
+**** Directed
+**** Undirected
+** Algorithms
+*** Sorting
+**** Bubble sort
+**** Quick sort
+**** Merge sort
+*** Searching
+**** Linear search
+**** Binary search
+*** Graph Algorithms
+**** BFS
+**** DFS
+** Complexity
+*** Big O notation
+*** Time complexity
+*** Space complexity
+@endmindmap

@@ -1,0 +1,22 @@
+@startgantt
+project starts 2024-03-01
+title Sprint 4 Planning
+[Sprint Planning] lasts 1 day
+[Story 1: User Login] lasts 3 days
+[Story 1: User Login] starts at [Sprint Planning]'s end
+[Story 2: Dashboard] lasts 5 days
+[Story 2: Dashboard] starts at [Sprint Planning]'s end
+[Story 3: Profile Page] lasts 4 days
+[Story 3: Profile Page] starts at [Story 1: User Login]'s end
+[Story 4: Settings] lasts 3 days
+[Story 4: Settings] starts at [Story 2: Dashboard]'s end
+[Bug Fixes] lasts 2 days
+[Bug Fixes] starts at [Story 3: Profile Page]'s end
+[Code Review] lasts 1 day
+[Code Review] starts at [Bug Fixes]'s end
+[Demo Preparation] lasts 1 day
+[Demo Preparation] starts at [Code Review]'s end
+[Sprint Review] happens at [Demo Preparation]'s end
+[Retro] lasts 1 day
+[Retro] starts at [Sprint Review]'s end
+@endgantt

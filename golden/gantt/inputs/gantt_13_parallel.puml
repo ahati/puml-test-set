@@ -1,0 +1,12 @@
+@startgantt
+[Project Start] happens 2024-01-01
+[Frontend Work] lasts 21 days
+[Backend Work] lasts 21 days
+[Database Work] lasts 14 days
+[Testing Work] lasts 14 days
+[Integration] lasts 7 days
+[Integration] starts at [Frontend Work]'s end
+[Integration] starts at [Backend Work]'s end
+[Final Deployment] lasts 3 days
+[Final Deployment] starts at [Integration]'s end
+@endgantt

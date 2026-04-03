@@ -1,0 +1,60 @@
+@startuml hybrid_cloud
+nwdiag {
+  network on_premise {
+    address = "192.168.0.0/16"
+    
+    onprem_router [address = "192.168.0.1"]
+    
+    group corporate_apps {
+      erp_server [address = "192.168.1.10"]
+      crm_server [address = "192.168.1.11"]
+      legacy_db [address = "192.168.1.20"]
+    }
+    
+    group infrastructure {
+      ad_controller [address = "192.168.2.1"]
+      dns_server [address = "192.168.2.2"]
+      backup_server [address = "192.168.2.3"]
+    }
+  }
+  
+  network vpn_tunnel {
+    address = "172.16.0.0/24"
+    
+    onprem_router [address = "172.16.0.1"]
+    cloud_gateway [address = "172.16.0.2"]
+  }
+  
+  network aws_vpc {
+    address = "10.0.0.0/16"
+    
+    cloud_gateway [address = "10.0.0.1"]
+    
+    group web_tier {
+      address = "10.0.1.0/24"
+      alb [address = "10.0.1.1"]
+      ec2_web01 [address = "10.0.1.10"]
+      ec2_web02 [address = "10.0.1.11"]
+    }
+    
+    group app_tier {
+      address = "10.0.2.0/24"
+      ec2_app01 [address = "10.0.2.10"]
+      ec2_app02 [address = "10.0.2.11"]
+      lambda_endpoint [address = "10.0.2.20"]
+    }
+  }
+  
+  network azure_vnet {
+    address = "10.1.0.0/16"
+    
+    azure_gateway [address = "10.1.0.1"]
+    
+    group analytics {
+      databricks [address = "10.1.1.10"]
+      synapse [address = "10.1.1.20"]
+      storage_account [address = "10.1.2.100"]
+    }
+  }
+}
+@enduml

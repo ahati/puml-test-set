@@ -1,0 +1,32 @@
+@startjson
+{
+  "data": {
+    "user": {
+      "id": "U123",
+      "name": "GraphQL User",
+      "posts": {
+        "edges": [
+          {
+            "node": {
+              "id": "P1",
+              "title": "First Post",
+              "comments": {"count": 5}
+            }
+          },
+          {
+            "node": {
+              "id": "P2",
+              "title": "Second Post",
+              "comments": {"count": 3}
+            }
+          }
+        ],
+        "pageInfo": {
+          "hasNextPage": true,
+          "endCursor": "cursor123"
+        }
+      }
+    }
+  }
+}
+@endjson

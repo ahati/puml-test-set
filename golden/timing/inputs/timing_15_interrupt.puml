@@ -1,0 +1,14 @@
+@startuml
+robust "IRQ" as IRQ
+robust "CPU" as CPU
+@0
+IRQ is low
+CPU is running
+@10
+IRQ is high
+@20
+CPU is handler
+@30
+IRQ is low
+CPU is running
+@enduml

@@ -1,0 +1,23 @@
+@startmindmap
+* Code Examples
+** Languages
+*** Python
+****<code>
+def hello():
+    print("Hello, World!")
+****</code>
+*** JavaScript
+****<code>
+function hello() {
+    console.log("Hello!");
+}
+****</code>
+** Algorithms
+*** Sorting
+****<code>
+for i in range(n):
+    for j in range(i+1, n):
+        if arr[i] > arr[j]:
+            swap(arr[i], arr[j])
+****</code>
+@endmindmap

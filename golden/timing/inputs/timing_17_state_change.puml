@@ -1,0 +1,11 @@
+@startuml
+concise "State" as S
+@0
+S is Idle
+@100
+S is Active
+@200
+S is Processing
+@300
+S is Done
+@enduml

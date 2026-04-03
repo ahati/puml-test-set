@@ -1,0 +1,15 @@
+@startuml
+actor Client
+node "API Gateway" as GW
+node "User Service" as US
+node "Order Service" as OS
+node "Payment Service" as PS
+database "User DB"
+database "Order DB"
+Client --> GW
+GW --> US
+GW --> OS
+GW --> PS
+US --> User DB
+OS --> Order DB
+@enduml

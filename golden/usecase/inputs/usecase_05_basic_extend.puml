@@ -1,0 +1,7 @@
+@startuml
+actor User
+usecase "View Page" as UC1
+usecase "Error" as UC2
+UC1 ..> UC2 : <<extend>>
+User --> UC1
+@enduml

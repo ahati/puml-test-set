@@ -1,0 +1,21 @@
+@startmindmap
+* Central Hub
+** Branch Alpha
+*** Alpha 1
+*** Alpha 2
+** Branch Beta
+*** Beta 1
+*** Beta 2
+**** Beta 2a
+**** Beta 2b
+** Branch Gamma
+*** Gamma 1
+*** Gamma 2
+left side
+** Branch Delta
+*** Delta 1
+*** Delta 2
+** Branch Epsilon
+*** Epsilon 1
+*** Epsilon 2
+@endmindmap

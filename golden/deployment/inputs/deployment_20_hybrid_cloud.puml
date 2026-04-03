@@ -1,0 +1,16 @@
+@startuml
+actor User
+node "On-Premise" {
+  node "Legacy App"
+  database "Legacy DB"
+}
+node "Cloud" {
+  node "Modern App"
+  database "Cloud DB"
+}
+User --> Legacy App
+User --> Modern App
+Legacy App --> Legacy DB
+Modern App --> Cloud DB
+Modern App ..> Legacy App : integration
+@enduml

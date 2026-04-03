@@ -1,0 +1,18 @@
+# Build outputs
+build/
+
+# Python
+__pycache__/
+*.pyc
+.pyvenv/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

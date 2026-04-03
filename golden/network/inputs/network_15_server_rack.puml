@@ -1,0 +1,38 @@
+@startuml server_rack_layout
+nwdiag {
+  network top_of_rack_switch {
+    address = "192.168.100.0/24"
+    
+    tor_switch [address = "192.168.100.1"]
+    
+    group rack_1 {
+      server_u1 [address = "192.168.100.10"]
+      server_u2 [address = "192.168.100.11"]
+      server_u3 [address = "192.168.100.12"]
+      server_u4 [address = "192.168.100.13"]
+    }
+  }
+  
+  network management_network {
+    address = "10.10.10.0/24"
+    
+    tor_switch [address = "10.10.10.1"]
+    server_u1 [address = "10.10.10.10"]
+    server_u2 [address = "10.10.10.11"]
+    server_u3 [address = "10.10.10.12"]
+    server_u4 [address = "10.10.10.13"]
+    ipmi_switch [address = "10.10.10.254"]
+  }
+  
+  network storage_fabric {
+    address = "172.16.100.0/24"
+    
+    server_u1 [address = "172.16.100.10"]
+    server_u2 [address = "172.16.100.11"]
+    server_u3 [address = "172.16.100.12"]
+    server_u4 [address = "172.16.100.13"]
+    san_switch [address = "172.16.100.1"]
+    storage_array [address = "172.16.100.100"]
+  }
+}
+@enduml

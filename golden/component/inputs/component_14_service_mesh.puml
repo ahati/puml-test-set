@@ -1,0 +1,12 @@
+@startuml
+component [Service A]
+component [Service B]
+component [Envoy Proxy A] as EPA
+component [Envoy Proxy B] as EPB
+component [Control Plane]
+[Service A] --> EPA
+EPA --> EPB
+EPB --> [Service B]
+[Control Plane] --> EPA
+[Control Plane] --> EPB
+@enduml

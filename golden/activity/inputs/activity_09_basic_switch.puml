@@ -1,0 +1,10 @@
+@startuml
+switch (variable)
+case (value1)
+    :Result 1;
+case (value2)
+    :Result 2;
+case (value3)
+    :Result 3;
+endswitch
+@enduml

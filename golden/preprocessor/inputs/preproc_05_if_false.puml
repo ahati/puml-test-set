@@ -1,0 +1,6 @@
+@startuml
+!if false
+Alice -> Bob : This should NOT appear
+!endif
+Alice -> Bob : This should appear
+@enduml

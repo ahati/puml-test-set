@@ -1,0 +1,26 @@
+@startuml router_config
+nwdiag {
+  network wan {
+    address = "203.0.113.0/24"
+    
+    router01 [address = "203.0.113.1"]
+  }
+  
+  network dmz {
+    address = "192.168.0.0/24"
+    
+    router01 [address = "192.168.0.1"]
+    firewall [address = "192.168.0.2"]
+    web_server [address = "192.168.0.10"]
+  }
+  
+  network lan {
+    address = "10.0.0.0/24"
+    
+    firewall [address = "10.0.0.1"]
+    switch01 [address = "10.0.0.2"]
+    workstation01 [address = "10.0.0.100"]
+    workstation02 [address = "10.0.0.101"]
+  }
+}
+@enduml

@@ -1,0 +1,56 @@
+@startyaml
+databases:
+  primary:
+    type: postgresql
+    connection:
+      host: db-primary.example.com
+      port: 5432
+      database: production_db
+      username: app_user
+      ssl: true
+      ssl_mode: require
+    pool:
+      min_size: 5
+      max_size: 50
+      max_overflow: 10
+      pool_timeout: 30
+      recycle: 3600
+    monitoring:
+      enabled: true
+      slow_query_threshold_ms: 100
+
+  replica:
+    type: postgresql
+    connection:
+      host: db-replica.example.com
+      port: 5432
+      database: production_db
+      username: app_readonly
+      ssl: true
+      ssl_mode: require
+    pool:
+      min_size: 3
+      max_size: 20
+    read_only: true
+
+  cache:
+    type: redis
+    connection:
+      host: redis-cluster.example.com
+      port: 6379
+      password: redis-password
+      database: 0
+    pool:
+      max_connections: 100
+    cluster:
+      enabled: true
+      nodes:
+        - redis-1.example.com:6379
+        - redis-2.example.com:6379
+        - redis-3.example.com:6379
+
+migrations:
+  enabled: true
+  directory: ./migrations
+  table_name: schema_migrations
+@endyaml

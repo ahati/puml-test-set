@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Student
+actor Teacher
+rectangle "Learning Platform" {
+  usecase "View Courses" as UC1
+  usecase "Submit Assignment" as UC2
+  usecase "Grade Assignment" as UC3
+  usecase "Post Announcement" as UC4
+}
+Student --> UC1
+Student --> UC2
+Teacher --> UC3
+Teacher --> UC4
+@enduml

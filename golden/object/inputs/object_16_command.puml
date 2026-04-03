@@ -1,0 +1,13 @@
+@startuml
+object "Invoker" as inv {
+  command
+}
+object "Command" as cmd {
+  execute()
+}
+object "Receiver" as rcv {
+  action()
+}
+inv --> cmd
+cmd --> rcv
+@enduml

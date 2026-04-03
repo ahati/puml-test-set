@@ -1,0 +1,13 @@
+@startuml
+object "Handler" as h1 {
+  setNext()
+}
+object "Handler" as h2 {
+  handle()
+}
+object "Handler" as h3 {
+  handle()
+}
+h1 --> h2
+h2 --> h3
+@enduml

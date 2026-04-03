@@ -1,0 +1,19 @@
+@startmindmap
+<style>
+mindmapDiagram {
+  node {
+    BackgroundColor #F5F5F5
+  }
+}
+</style>
+* Colorful Mindmap
+**[#E53935] Red Branch
+**[#43A047] Green Branch
+***[#66BB6A] Light Green
+***[#2E7D32] Dark Green
+**[#1E88E5] Blue Branch
+***[#42A5F5] Light Blue
+***[#1565C0] Dark Blue
+**[#FB8C00] Orange Branch
+**[#8E24AA] Purple Branch
+@endmindmap

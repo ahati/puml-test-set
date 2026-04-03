@@ -1,0 +1,18 @@
+@startyaml
+fruits:
+  - apple
+  - banana
+  - orange
+  - grape
+numbers:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+mixed:
+  - string value
+  - 42
+  - true
+  - null
+@endyaml

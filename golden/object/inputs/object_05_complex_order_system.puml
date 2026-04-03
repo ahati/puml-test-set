@@ -1,0 +1,32 @@
+@startuml
+object "Order:Order" as Order {
+    id = 12345
+    date = "2024-01-01"
+    status = "shipped"
+}
+
+object "Customer:John" as Customer {
+    name = "John Doe"
+    email = "john@example.com"
+}
+
+object "OrderLine:1" as Line1 {
+    product = "Widget"
+    quantity = 2
+}
+
+object "OrderLine:2" as Line2 {
+    product = "Gadget"
+    quantity = 1
+}
+
+object "Address:Home" as Address {
+    street = "123 Main St"
+    city = "Boston"
+}
+
+Order -- Customer : places
+Order -- Line1 : contains
+Order -- Line2 : contains
+Customer -- Address : has
+@enduml

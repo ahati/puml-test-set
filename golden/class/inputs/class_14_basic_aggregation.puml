@@ -1,0 +1,5 @@
+@startuml
+class Department
+class Employee
+Department o-- Employee
+@enduml

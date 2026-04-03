@@ -1,0 +1,14 @@
+@startuml
+robust "Clock" as C
+robust "Data0" as D0
+robust "Data1" as D1
+robust "Data2" as D2
+@0
+C is high
+D0 is 0
+D1 is 0
+D2 is 0
+@10
+C is low
+D0 is 1
+@enduml

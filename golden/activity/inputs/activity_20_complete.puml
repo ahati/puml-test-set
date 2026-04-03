@@ -1,0 +1,20 @@
+@startuml
+start
+:Initialize;
+if (Check?)
+  #LightBlue:Process A;
+  while (Loop?)
+    :Iteration;
+  endwhile
+else
+  #Pink:Process B;
+  switch (Type?)
+  case (X)
+    :Handle X;
+  case (Y)
+    :Handle Y;
+  endswitch
+endif
+:Cleanup;
+stop
+@enduml

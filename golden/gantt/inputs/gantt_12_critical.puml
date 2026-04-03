@@ -1,0 +1,12 @@
+@startgantt
+[Critical Path Task A] lasts 10 days
+[Critical Path Task A] is colored in red
+[Critical Path Task B] lasts 15 days
+[Critical Path Task B] starts at [Critical Path Task A]'s end
+[Critical Path Task B] is colored in red
+[Non-Critical Task] lasts 5 days
+[Non-Critical Task] is colored in gray
+[Final Task] lasts 7 days
+[Final Task] starts at [Critical Path Task B]'s end
+[Final Task] is colored in red
+@endgantt

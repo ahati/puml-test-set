@@ -1,0 +1,5 @@
+@startuml
+class Order
+class OrderLine
+Order "1" *-- "many" OrderLine
+@enduml

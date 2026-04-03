@@ -1,0 +1,140 @@
+# PlantUML Rust Golden Test Configuration
+
+# Path configurations
+paths:
+  # Path to PlantUML JAR file
+  plantuml_jar: /usr/share/plantuml/plantuml.jar
+  
+  # Path to Rust binary (relative to this directory)
+  rust_binary: ../target/release/plantuml-rust
+  
+  # Directory containing golden test data
+  golden_dir: ./golden
+  
+  # Build output directory
+  build_dir: ./build
+  
+  # Test output subdirectory
+  test_output: ./build/test
+  
+  # Reports output directory
+  reports_dir: ./build/test/reports
+
+# Diagram types to test
+diagram_types:
+  - activity
+  - class
+  - sequence
+  - state
+  - usecase
+  - component
+  - deployment
+  - object
+  - timing
+  - ditaa
+  - gantt
+  - json
+  - mindmap
+  - network
+  - yaml
+  - preprocessor
+
+# Java/PlantUML settings
+java:
+  # Enable headless mode
+  headless: true
+  
+  # JVM options
+  jvm_options:
+    - "-Xmx1024m"
+    - "-Dfile.encoding=UTF-8"
+
+# PlantUML generation options
+plantuml:
+  # Output format
+  format: svg
+  
+  # Additional options
+  options:
+    - "-tsvg"
+    - "-charset"
+    - "UTF-8"
+
+# Comparison settings
+comparison:
+  # Strict comparison (exact match)
+  strict: false
+  
+  # Tolerance for numeric differences (0.0 = exact)
+  tolerance: 0.001
+  
+  # Normalize whitespace before comparison
+  normalize_whitespace: true
+  
+  # XML attributes to ignore during comparison
+  ignore_attributes:
+    - "width"
+    - "height"
+    - "viewBox"
+  
+  # XML elements to ignore during comparison
+  ignore_elements: []
+  
+  # Ignore text content differences
+  ignore_text: false
+  
+  # Sort attributes before comparison
+  sort_attributes: true
+
+# Test execution settings
+execution:
+  # Stop on first failure
+  fail_fast: false
+  
+  # Parallel execution
+  parallel: false
+  
+  # Number of workers for parallel execution
+  workers: 4
+  
+  # Timeout per test (seconds)
+  timeout: 30
+  
+  # Retry failed tests
+  retry_count: 0
+
+# Sample fetching settings
+samples:
+  # PlantUML examples repository
+  repo_url: https://github.com/plantuml/plantuml
+  
+  # Branch to use
+  branch: master
+  
+  # Maximum samples per diagram type
+  max_per_type: 10
+
+# Reporting settings
+reporting:
+  # Output format
+  format: json
+  
+  # Include diff output for failures
+  include_diff: true
+  
+  # Include execution time
+  include_timing: true
+  
+  # Generate HTML report
+  html_report: false
+
+# Logging settings
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: INFO
+  
+  # Log to file
+  file: null
+  
+  # Log format
+  format: "%(asctime)s - %(levelname)s - %(message)s"

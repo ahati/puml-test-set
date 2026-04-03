@@ -1,0 +1,12 @@
+@startmindmap
+* Root Node
+**[#FFAAAA] Red Box
+***[#AAFFAA] Green Child
+****[#AAAAFF] Blue Grandchild
+**[#FFFFAA] Yellow Box
+***[#FFAAFF] Magenta Child
+**[#AAFFFF] Cyan Box
+left side
+**[#EEEEEE] Gray Left
+***[#CCCCCC] Darker Gray
+@endmindmap

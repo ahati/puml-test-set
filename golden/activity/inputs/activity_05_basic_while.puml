@@ -1,0 +1,5 @@
+@startuml
+while (has more) is (yes)
+    :Process item;
+endwhile (no)
+@enduml

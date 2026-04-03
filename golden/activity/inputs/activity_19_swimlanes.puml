@@ -1,0 +1,10 @@
+@startuml
+|Swimlane 1|
+start
+:Action 1;
+|Swimlane 2|
+:Action 2;
+|Swimlane 3|
+:Action 3;
+stop
+@enduml

@@ -1,0 +1,87 @@
+@startuml enterprise_network
+nwdiag {
+  network internet {
+    isp_router [address = "203.0.113.1"]
+  }
+  
+  network dmz {
+    address = "192.168.100.0/24"
+    
+    edge_firewall [address = "192.168.100.1"]
+    web_proxy [address = "192.168.100.2"]
+    mail_gateway [address = "192.168.100.3"]
+    vpn_concentrator [address = "192.168.100.4"]
+    reverse_proxy [address = "192.168.100.10"]
+  }
+  
+  network core_network {
+    address = "10.0.0.0/16"
+    
+    edge_firewall [address = "10.0.0.1"]
+    core_switch [address = "10.0.0.2"]
+    
+    group server_farm {
+      virtualization_host01 [address = "10.0.1.10"]
+      virtualization_host02 [address = "10.0.1.11"]
+      storage_san [address = "10.0.1.100"]
+    }
+  }
+  
+  network production_vlan {
+    address = "10.10.0.0/24"
+    
+    core_switch [address = "10.10.0.1"]
+    
+    group prod_applications {
+      erp_server [address = "10.10.0.10"]
+      crm_server [address = "10.10.0.11"]
+      hr_system [address = "10.10.0.12"]
+      finance_app [address = "10.10.0.13"]
+    }
+    
+    group prod_databases {
+      sql_cluster01 [address = "10.10.0.50"]
+      sql_cluster02 [address = "10.10.0.51"]
+      oracle_rac01 [address = "10.10.0.60"]
+    }
+  }
+  
+  network development_vlan {
+    address = "10.20.0.0/24"
+    
+    core_switch [address = "10.20.0.1"]
+    
+    group dev_infrastructure {
+      jenkins_server [address = "10.20.0.10"]
+      gitlab_server [address = "10.20.0.11"]
+      nexus_repository [address = "10.20.0.12"]
+      dev_db [address = "10.20.0.50"]
+    }
+  }
+  
+  network user_vlan {
+    address = "10.100.0.0/16"
+    
+    core_switch [address = "10.100.0.1"]
+    floor_switch01 [address = "10.100.1.1"]
+    floor_switch02 [address = "10.100.2.1"]
+    workstation_pool [address = "10.100.100.0/24"]
+  }
+  
+  network management_vlan {
+    address = "10.200.0.0/24"
+    
+    core_switch [address = "10.200.0.1"]
+    
+    group mgmt_services {
+      ad_controller01 [address = "10.200.0.10"]
+      ad_controller02 [address = "10.200.0.11"]
+      dns_primary [address = "10.200.0.20"]
+      dns_secondary [address = "10.200.0.21"]
+      dhcp_server [address = "10.200.0.30"]
+      monitoring_server [address = "10.200.0.40"]
+      backup_appliance [address = "10.200.0.50"]
+    }
+  }
+}
+@enduml

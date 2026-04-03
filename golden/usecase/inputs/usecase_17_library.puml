@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Member
+actor Librarian
+rectangle "Library System" {
+  usecase "Search Book" as UC1
+  usecase "Borrow Book" as UC2
+  usecase "Return Book" as UC3
+  usecase "Register Member" as UC4
+}
+Member --> UC1
+Member --> UC2
+Member --> UC3
+Librarian --> UC4
+@enduml

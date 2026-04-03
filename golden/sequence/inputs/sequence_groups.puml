@@ -1,0 +1,40 @@
+@startuml
+title Sequence Diagram with Groups and Colors
+
+participant Client
+participant Server
+database Database
+
+group Initialization #LightBlue
+    Client -> Server : connect()
+    activate Server
+    Server -> Database : init()
+    activate Database
+    Database --> Server : OK
+    deactivate Database
+end
+
+alt "User Authenticated"
+    group #LightGreen "Process Request"
+        Client -> Server : GET /data
+        Server -> Database : SELECT * FROM data
+        activate Database
+        Database --> Server : results
+        deactivate Database
+        Server --> Client : 200 OK
+    end
+else "Anonymous User"
+    Client -> Server : GET /public
+    Server --> Client : 200 OK
+end
+
+Client -> Server : disconnect()
+deactivate Server
+
+legend right
+  |= Color |= Meaning |
+  | <back:#LightBlue>Blue</back> | Setup/Initialization |
+  | <back:#LightGreen>Green</back> | Normal flow |
+endlegend
+
+@enduml

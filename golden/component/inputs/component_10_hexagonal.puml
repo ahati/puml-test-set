@@ -1,0 +1,13 @@
+@startuml
+component [Application Core]
+component [Web Adapter] as Web
+component [Database Adapter] as DB
+component [External API] as API
+port "Input Port"
+port "Output Port"
+Web --> Input Port
+Input Port --> [Application Core]
+[Application Core] --> Output Port
+Output Port --> DB
+Output Port --> API
+@enduml

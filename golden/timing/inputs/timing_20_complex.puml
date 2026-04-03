@@ -1,0 +1,20 @@
+@startuml
+robust "CLK" as CLK
+robust "ADDR" as ADDR
+robust "DATA" as DATA
+robust "CTRL" as CTRL
+@0
+CLK is low
+ADDR is idle
+DATA is idle
+CTRL is idle
+@10
+CLK is high
+ADDR is A0
+@20
+CLK is low
+@30
+CLK is high
+DATA is D0
+CTRL is RD
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+node "ServerNode" {
+    component "WebApp" as W
+    component "Database" as DB
+    W --> DB
+}
+@enduml

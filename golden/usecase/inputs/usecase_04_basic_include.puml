@@ -1,0 +1,7 @@
+@startuml
+actor User
+usecase "Login" as UC1
+usecase "Authenticate" as UC2
+UC1 ..> UC2 : <<include>>
+User --> UC1
+@enduml

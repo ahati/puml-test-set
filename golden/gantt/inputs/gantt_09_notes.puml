@@ -1,0 +1,12 @@
+@startgantt
+[Task A] lasts 10 days
+note bottom
+  This task requires
+  stakeholder approval
+end note
+[Task B] lasts 14 days
+note top
+  High priority!
+end note
+[Task C] lasts 7 days
+@endgantt

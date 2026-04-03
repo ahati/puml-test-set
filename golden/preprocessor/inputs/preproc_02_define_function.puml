@@ -1,0 +1,4 @@
+@startuml
+!define GREETING(name) Hello, %0!
+Alice -> Bob : GREETING(World)
+@enduml

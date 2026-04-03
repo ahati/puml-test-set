@@ -1,0 +1,76 @@
+@startuml
+skinparam backgroundColor #FEFEFE
+
+title Complex Sequence Diagram Demo
+
+box "Authentication Service" #LightBlue
+participant "Login UI" as UI
+participant "Auth Controller" as AC
+participant "User Service" as US
+end box
+
+participant "Database" as DB
+participant "Email Service" as ES
+
+group "Login Flow"
+    UI -> AC : POST /login
+    activate AC
+
+    group "Validate Credentials"
+        AC -> US : verifyUser(email, password)
+        activate US
+
+        US -> DB : SELECT user WHERE email=?
+        activate DB
+        DB --> US : User record
+        deactivate DB
+
+        US --> AC : User object
+        deactivate US
+    end
+
+    group "Create Session" #LightGreen
+        AC -> AC : generateSessionToken()
+        AC -> DB : INSERT session
+        activate DB
+        DB --> AC : Session created
+        deactivate DB
+    end
+end
+
+group "Send Welcome Email" #LightYellow
+    AC -> ES : sendEmail(user, "welcome")
+    activate ES
+    ES --> AC : Email sent
+    deactivate ES
+end
+
+alt "Login Successful"
+    AC --> UI : 200 OK {token, user}
+    UI -> UI : redirect(/dashboard)
+else "Login Failed"
+    AC --> UI : 401 Unauthorized
+    UI -> UI : showError("Invalid credentials")
+end
+
+deactivate AC
+
+group "Logout Flow"
+    UI -> AC : POST /logout
+    activate AC
+    AC -> DB : DELETE session WHERE token=?
+    activate DB
+    DB --> AC : Session deleted
+    deactivate DB
+    AC --> UI : 200 OK
+    deactivate AC
+end
+
+legend right
+  |= Element |= Description |
+  | <back:#LightBlue>Box</back> | Groups related participants |
+  | <back:#LightGreen>Group</back> | Conditional/logical grouping |
+  | <back:#LightYellow>Group</back> | Async operations |
+endlegend
+
+@enduml

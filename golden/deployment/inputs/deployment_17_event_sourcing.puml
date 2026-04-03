@@ -1,0 +1,11 @@
+@startuml
+actor Client
+node "Command" as CMD
+node "Event Store" as ES
+node "Projection" as PR
+database "Read Model"
+Client --> CMD
+CMD --> ES
+ES --> PR
+PR --> Read Model
+@enduml

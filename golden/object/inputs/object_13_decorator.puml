@@ -1,0 +1,13 @@
+@startuml
+object "Component" as c {
+  operation()
+}
+object "Decorator" as d {
+  component
+}
+object "ConcreteDecorator" as cd {
+  addedBehavior()
+}
+d --> c
+cd --|> d
+@enduml

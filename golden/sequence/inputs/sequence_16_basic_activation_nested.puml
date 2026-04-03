@@ -1,0 +1,9 @@
+@startuml
+Alice -> Bob: Request
+activate Bob
+Bob -> Carol: Sub-request
+activate Carol
+Carol --> Bob: Sub-response
+deactivate Carol
+deactivate Bob
+@enduml

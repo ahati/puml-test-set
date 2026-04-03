@@ -1,0 +1,12 @@
+@startuml
+object "Prototype" as p {
+  clone()
+}
+object "ConcretePrototype" as cp {
+  field = "value"
+}
+object "Client" as c {
+}
+c ..> cp : clone
+cp --|> p
+@enduml

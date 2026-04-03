@@ -1,0 +1,6 @@
+@startuml
+Alice -> Bob: Request
+activate Bob
+Bob --> Alice: Response
+deactivate Bob
+@enduml

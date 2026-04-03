@@ -1,0 +1,11 @@
+@startuml
+actor User
+node "Application Core" as Core
+node "Web Adapter" as Web
+node "Database Adapter" as DB
+node "External API" as API
+User --> Web
+Web --> Core
+Core --> DB
+Core --> API
+@enduml

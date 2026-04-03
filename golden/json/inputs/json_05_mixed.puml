@@ -1,0 +1,12 @@
+@startjson
+{
+  "id": 12345,
+  "name": "Product",
+  "active": true,
+  "tags": ["sale", "featured"],
+  "metadata": {
+    "created": "2024-01-15",
+    "views": 1000
+  }
+}
+@endjson

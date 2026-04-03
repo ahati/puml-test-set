@@ -1,0 +1,13 @@
+@startuml
+object "Mediator" as m {
+  notify()
+}
+object "Colleague" as c1 {
+  send()
+}
+object "Colleague" as c2 {
+  receive()
+}
+c1 --> m
+c2 --> m
+@enduml

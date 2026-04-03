@@ -1,0 +1,5 @@
+@startuml
+actor User
+usecase "Login" as UC1
+note bottom of UC1 : This is a note
+@enduml

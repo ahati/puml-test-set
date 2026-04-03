@@ -1,0 +1,14 @@
+@startuml
+robust "Address" as A
+robust "Data" as D
+robust "WE" as WE
+robust "OE" as OE
+@0
+A is A0
+WE is low
+OE is high
+@10
+WE is high
+@20
+D is D0
+@enduml

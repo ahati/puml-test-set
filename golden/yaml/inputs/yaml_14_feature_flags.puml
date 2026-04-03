@@ -1,0 +1,64 @@
+@startyaml
+feature_flags:
+  enabled: true
+  provider: launchdarkly
+  cache_ttl_seconds: 60
+
+  flags:
+    new_dashboard:
+      enabled: true
+      rollout_percentage: 100
+      target_groups:
+        - beta_users
+        - premium_users
+      variants:
+        - control
+        - new_ui
+
+    dark_mode:
+      enabled: true
+      rollout_percentage: 50
+      default_value: false
+
+    beta_features:
+      enabled: true
+      rollout_percentage: 10
+      target_users:
+        - user_123
+        - user_456
+      conditions:
+        - attribute: email
+          operator: endsWith
+          value: "@company.com"
+
+    api_v2:
+      enabled: false
+      rollout_percentage: 0
+      kill_switch: true
+
+    enhanced_analytics:
+      enabled: true
+      rollout_percentage: 75
+      staged_rollout:
+        - day: 1
+          percentage: 10
+        - day: 3
+          percentage: 25
+        - day: 7
+          percentage: 50
+        - day: 14
+          percentage: 100
+
+  targeting_rules:
+    beta_users:
+      description: Users opted into beta program
+      query: "user.beta = true"
+
+    premium_users:
+      description: Users with premium subscription
+      query: "user.tier = premium"
+
+    internal_users:
+      description: Company internal users
+      query: "user.email endsWith @company.com"
+@endyaml

@@ -1,0 +1,75 @@
+@startyaml
+logging:
+  version: 1
+  disable_existing_loggers: false
+
+  formatters:
+    standard:
+      format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+    detailed:
+      format: "%(asctime)s [%(levelname)s] %(name)s:%(lineno)d - %(message)s"
+      datefmt: "%Y-%m-%d %H:%M:%S"
+    json:
+      format: json
+      fields:
+        - timestamp
+        - level
+        - logger
+        - message
+        - exception
+
+  handlers:
+    console:
+      class: logging.StreamHandler
+      level: DEBUG
+      formatter: standard
+      stream: ext://sys.stdout
+
+    file:
+      class: logging.handlers.RotatingFileHandler
+      level: INFO
+      formatter: detailed
+      filename: /var/log/app/app.log
+      maxBytes: 10485760
+      backupCount: 5
+      encoding: utf8
+
+    error_file:
+      class: logging.handlers.RotatingFileHandler
+      level: ERROR
+      formatter: detailed
+      filename: /var/log/app/error.log
+      maxBytes: 5242880
+      backupCount: 10
+
+    syslog:
+      class: logging.handlers.SysLogHandler
+      level: WARNING
+      formatter: standard
+      address: /dev/log
+      facility: local0
+
+  loggers:
+    myapp:
+      level: DEBUG
+      handlers:
+        - console
+        - file
+      propagate: false
+
+    myapp.api:
+      level: INFO
+      handlers:
+        - console
+        - file
+
+    myapp.database:
+      level: WARNING
+      handlers:
+        - error_file
+
+  root:
+    level: WARNING
+    handlers:
+      - console
+@endyaml

@@ -1,0 +1,12 @@
+@startgantt
+[Critical Task] lasts 5 days
+[Critical Task] is colored in red
+[Design Task] lasts 10 days
+[Design Task] is colored in blue
+[Development Task] lasts 15 days
+[Development Task] is colored in green
+[Testing Task] lasts 7 days
+[Testing Task] is colored in orange
+[Documentation] lasts 8 days
+[Documentation] is colored in purple
+@endgantt

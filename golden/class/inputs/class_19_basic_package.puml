@@ -1,0 +1,5 @@
+@startuml
+package MyPackage {
+    class MyClass
+}
+@enduml

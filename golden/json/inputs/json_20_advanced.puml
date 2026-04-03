@@ -1,0 +1,51 @@
+@startjson
+{
+  "application": {
+    "name": "Enterprise Suite",
+    "version": "3.2.1",
+    "environment": "production"
+  },
+  "features": {
+    "authentication": {
+      "enabled": true,
+      "providers": ["oauth2", "saml", "ldap"],
+      "session_timeout": 3600
+    },
+    "analytics": {
+      "enabled": true,
+      "tracking_id": "UA-12345678-1",
+      "events": [
+        {"name": "page_view", "sample_rate": 1.0},
+        {"name": "click", "sample_rate": 0.1}
+      ]
+    }
+  },
+  "integrations": {
+    "crm": {
+      "type": "salesforce",
+      "api_version": "v56.0",
+      "sync_interval": 300
+    },
+    "payment": {
+      "type": "stripe",
+      "webhook_events": ["payment.succeeded", "payment.failed"]
+    }
+  },
+  "monitoring": {
+    "metrics": {
+      "provider": "datadog",
+      "namespace": "enterprise.app"
+    },
+    "alerts": {
+      "channels": ["slack", "email"],
+      "rules": [
+        {
+          "name": "high_error_rate",
+          "condition": "error_rate > 0.05",
+          "severity": "critical"
+        }
+      ]
+    }
+  }
+}
+@endjson

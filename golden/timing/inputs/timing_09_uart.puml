@@ -1,0 +1,13 @@
+@startuml
+robust "TX" as TX
+robust "RX" as RX
+@0
+TX is idle
+RX is idle
+@10
+TX is start
+@20
+TX is data
+@30
+TX is stop
+@enduml

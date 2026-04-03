@@ -1,0 +1,6 @@
+@startuml
+!$name = "Alice"
+!$age = 30
+note left: Name: $name, Age: $age
+Alice -> Bob: Hello
+@enduml

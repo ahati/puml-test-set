@@ -1,0 +1,3 @@
+@startuml
+timing: A B C
+@enduml

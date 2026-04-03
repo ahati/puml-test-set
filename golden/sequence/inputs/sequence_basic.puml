@@ -1,0 +1,10 @@
+@startuml
+title Simple Sequence Diagram
+
+Alice -> Bob: Hello Bob
+Bob --> Alice: Hi Alice
+
+Alice -> Bob: How are you?
+Bob --> Alice: I'm fine, thanks!
+
+@enduml

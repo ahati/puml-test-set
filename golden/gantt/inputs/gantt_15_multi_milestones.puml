@@ -1,0 +1,14 @@
+@startgantt
+project starts 2024-01-01
+[Phase 1] lasts 14 days
+[M1: Design Complete] happens at [Phase 1]'s end
+[Phase 2] lasts 21 days
+[Phase 2] starts at [Phase 1]'s end
+[M2: Development Complete] happens at [Phase 2]'s end
+[Phase 3] lasts 14 days
+[Phase 3] starts at [Phase 2]'s end
+[M3: Testing Complete] happens at [Phase 3]'s end
+[Phase 4] lasts 7 days
+[Phase 4] starts at [Phase 3]'s end
+[M4: Release] happens at [Phase 4]'s end
+@endgantt

@@ -1,0 +1,12 @@
+@startgantt
+!$phase1 = [Phase 1]
+$phase1 lasts 30 days
+  [Task 1.1] lasts 10 days
+  [Task 1.2] lasts 15 days
+  [Task 1.3] lasts 8 days
+!$phase2 = [Phase 2]
+$phase2 lasts 25 days
+$phase2 starts at $phase1's end
+  [Task 2.1] lasts 12 days
+  [Task 2.2] lasts 10 days
+@endgantt

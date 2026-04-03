@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor Customer
+actor "Payment System" as Payment
+actor "Warehouse" as Warehouse
+
+usecase "Browse Products" as UC1
+usecase "Add to Cart" as UC2
+usecase "Place Order" as UC3
+usecase "Make Payment" as UC4
+usecase "Ship Order" as UC5
+
+Customer --> UC1
+Customer --> UC2
+Customer --> UC3
+UC3 ..> UC4 : <<include>>
+UC3 ..> UC5 : <<include>>
+UC4 --> Payment
+UC5 --> Warehouse
+@enduml

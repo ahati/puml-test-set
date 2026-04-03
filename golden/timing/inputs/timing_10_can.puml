@@ -1,0 +1,13 @@
+@startuml
+robust "CAN_H" as H
+robust "CAN_L" as L
+@0
+H is recessive
+L is recessive
+@10
+H is dominant
+L is dominant
+@20
+H is recessive
+L is recessive
+@enduml

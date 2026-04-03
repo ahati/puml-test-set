@@ -1,0 +1,5 @@
+@startuml
+!log Processing diagram
+Alice -> Bob : Hello
+!log Finished processing
+@enduml

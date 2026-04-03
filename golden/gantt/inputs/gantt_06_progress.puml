@@ -1,0 +1,8 @@
+@startgantt
+[Task In Progress] lasts 10 days
+[Task In Progress] is 60% completed
+[Completed Task] lasts 5 days
+[Completed Task] is 100% completed
+[Not Started] lasts 7 days
+[Not Started] is 0% completed
+@endgantt

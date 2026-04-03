@@ -1,0 +1,5 @@
+@startuml
+participant "Bob" as B
+database "MyDB" as DB
+Bob -> DB: Query
+@enduml

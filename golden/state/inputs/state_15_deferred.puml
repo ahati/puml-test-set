@@ -1,0 +1,6 @@
+@startuml
+state Active {
+  Active : event / defer
+}
+[*] --> Active
+@enduml

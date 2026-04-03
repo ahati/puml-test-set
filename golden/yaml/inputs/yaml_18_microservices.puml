@@ -1,0 +1,122 @@
+@startyaml
+microservices:
+  architecture: event-driven
+  communication:
+    sync: rest
+    async: kafka
+
+services:
+  user-service:
+    name: user-service
+    version: 2.0.0
+    replicas: 3
+    port: 8080
+    resources:
+      cpu: 500m
+      memory: 512Mi
+    dependencies:
+      - postgres-user-db
+      - redis-cache
+      - kafka
+    endpoints:
+      - path: /api/v1/users
+        method: GET
+        description: List users
+      - path: /api/v1/users/{id}
+        method: GET
+        description: Get user by ID
+      - path: /api/v1/users
+        method: POST
+        description: Create user
+    events:
+      publishes:
+        - user.created
+        - user.updated
+        - user.deleted
+      subscribes: []
+
+  order-service:
+    name: order-service
+    version: 1.5.0
+    replicas: 5
+    port: 8080
+    resources:
+      cpu: 1000m
+      memory: 1Gi
+    dependencies:
+      - postgres-order-db
+      - redis-cache
+      - kafka
+    endpoints:
+      - path: /api/v1/orders
+        method: GET
+        description: List orders
+      - path: /api/v1/orders/{id}
+        method: GET
+        description: Get order by ID
+      - path: /api/v1/orders
+        method: POST
+        description: Create order
+    events:
+      publishes:
+        - order.created
+        - order.cancelled
+        - order.completed
+      subscribes:
+        - user.created
+        - payment.completed
+
+  notification-service:
+    name: notification-service
+    version: 1.0.0
+    replicas: 2
+    port: 8080
+    resources:
+      cpu: 250m
+      memory: 256Mi
+    dependencies:
+      - kafka
+      - smtp-server
+      - sms-provider
+    events:
+      publishes:
+        - notification.sent
+        - notification.failed
+      subscribes:
+        - user.created
+        - order.created
+
+infrastructure:
+  kafka:
+    brokers:
+      - kafka-1:9092
+      - kafka-2:9092
+      - kafka-3:9092
+    topics:
+      - name: users
+        partitions: 6
+        replication: 3
+      - name: orders
+        partitions: 12
+        replication: 3
+      - name: notifications
+        partitions: 3
+        replication: 3
+
+  postgres:
+    instances:
+      - name: postgres-user-db
+        host: user-db.internal
+        port: 5432
+        database: users
+      - name: postgres-order-db
+        host: order-db.internal
+        port: 5432
+        database: orders
+
+  redis:
+    cluster:
+      - redis-1.internal:6379
+      - redis-2.internal:6379
+      - redis-3.internal:6379
+@endyaml

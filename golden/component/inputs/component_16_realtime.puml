@@ -1,0 +1,11 @@
+@startuml
+component [WebSocket Server]
+component [Event Loop]
+component [Pub/Sub]
+component [Client Connections]
+component [Message Queue]
+[Client Connections] --> [WebSocket Server]
+[WebSocket Server] --> [Event Loop]
+[Event Loop] --> [Pub/Sub]
+[Pub/Sub] --> [Message Queue]
+@enduml

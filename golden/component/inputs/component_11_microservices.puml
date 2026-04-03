@@ -1,0 +1,11 @@
+@startuml
+component [API Gateway]
+component [User Service]
+component [Order Service]
+component [Payment Service]
+component [Notification Service]
+[API Gateway] --> [User Service]
+[API Gateway] --> [Order Service]
+[Order Service] --> [Payment Service]
+[Payment Service] --> [Notification Service]
+@enduml

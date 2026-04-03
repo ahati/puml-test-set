@@ -1,0 +1,42 @@
+@startmindmap
+* E-Commerce Platform
+** Frontend Layer
+*** Web Application
+**** React SPA
+**** State Management
+**** UI Components
+*** Mobile Apps
+**** iOS App
+**** Android App
+** API Gateway
+*** Authentication
+*** Rate Limiting
+*** Request Routing
+** Backend Services
+*** User Service
+**** Registration
+**** Profile Management
+*** Product Service
+**** Catalog
+**** Inventory
+*** Order Service
+**** Cart
+**** Checkout
+**** Payment Processing
+** Data Layer
+*** Primary Database
+**** PostgreSQL
+**** User data
+**** Order data
+*** Cache Layer
+**** Redis
+**** Session data
+**** Product cache
+*** Search Engine
+**** Elasticsearch
+**** Product indexing
+** Infrastructure
+*** Kubernetes
+*** CI/CD Pipeline
+*** Monitoring
+@endmindmap

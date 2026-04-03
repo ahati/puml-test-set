@@ -1,0 +1,13 @@
+@startuml
+clock "Clock" as C
+concise "Data" as D
+@0
+C is high
+D is idle
+@50
+C is low
+D is active
+@100
+C is high
+D is idle
+@enduml

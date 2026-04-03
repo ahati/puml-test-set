@@ -1,0 +1,7 @@
+@startuml
+Alice -> Bob: Request
+critical Critical Section
+Bob -> Carol: Process
+Carol --> Bob: Done
+end
+@enduml

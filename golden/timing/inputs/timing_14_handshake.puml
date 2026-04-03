@@ -1,0 +1,16 @@
+@startuml
+robust "REQ" as REQ
+robust "ACK" as ACK
+robust "DATA" as DATA
+@0
+REQ is low
+ACK is low
+DATA is idle
+@10
+REQ is high
+@20
+ACK is high
+DATA is valid
+@30
+REQ is low
+@enduml

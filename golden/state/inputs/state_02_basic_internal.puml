@@ -1,0 +1,7 @@
+@startuml
+state StateA {
+    entry / :do entry
+    exit / :do exit
+    stateA : do actions
+}
+@enduml

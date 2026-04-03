@@ -1,0 +1,11 @@
+@startuml
+actor User
+node "Command Handler" as CH
+node "Query Handler" as QH
+database "Write DB"
+database "Read DB"
+User --> CH
+User --> QH
+CH --> Write DB
+QH --> Read DB
+@enduml

@@ -1,0 +1,27 @@
+@startjson
+{
+  "company": {
+    "name": "TechCorp",
+    "departments": [
+      {
+        "name": "Engineering",
+        "teams": [
+          {
+            "name": "Frontend",
+            "members": [
+              {"name": "Alice", "role": "Lead"},
+              {"name": "Bob", "role": "Developer"}
+            ]
+          },
+          {
+            "name": "Backend",
+            "members": [
+              {"name": "Carol", "role": "Lead"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+@endjson

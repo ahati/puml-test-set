@@ -1,0 +1,5 @@
+@startuml
+:Start action;
+detach
+:After detach;
+@enduml

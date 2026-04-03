@@ -1,0 +1,8 @@
+@startuml
+start
+repeat
+  :Action;
+  :More Action;
+repeat until (Done?)
+stop
+@enduml

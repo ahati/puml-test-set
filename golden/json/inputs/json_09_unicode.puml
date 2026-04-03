@@ -1,0 +1,9 @@
+@startjson
+{
+  "greeting": "Hello 世界",
+  "emoji": "😀 🎉 🚀",
+  "japanese": "こんにちは",
+  "arabic": "مرحبا",
+  "symbols": "© ® ™ € £ ¥"
+}
+@endjson

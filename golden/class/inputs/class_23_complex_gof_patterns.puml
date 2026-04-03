@@ -1,0 +1,20 @@
+@startuml
+title Design Patterns Example
+
+interface Strategy {
+    + execute()
+}
+
+class Context {
+    - strategy: Strategy
+    + setStrategy(s: Strategy)
+    + executeStrategy()
+}
+
+class ConcreteStrategyA
+class ConcreteStrategyB
+
+Strategy <|.. ConcreteStrategyA
+Strategy <|.. ConcreteStrategyB
+Context o-- Strategy
+@enduml

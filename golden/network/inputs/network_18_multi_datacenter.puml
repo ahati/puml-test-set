@@ -1,0 +1,50 @@
+@startuml multi_datacenter
+nwdiag {
+  network inter_dc_link {
+    address = "10.255.0.0/24"
+    
+    dc1_router [address = "10.255.0.1"]
+    dc2_router [address = "10.255.0.2"]
+    dc3_router [address = "10.255.0.3"]
+  }
+  
+  network datacenter_1 {
+    address = "10.1.0.0/16"
+    
+    dc1_router [address = "10.1.0.1"]
+    
+    group dc1_production {
+      dc1_lb [address = "10.1.1.1"]
+      dc1_web01 [address = "10.1.1.10"]
+      dc1_web02 [address = "10.1.1.11"]
+      dc1_db [address = "10.1.2.10"]
+    }
+  }
+  
+  network datacenter_2 {
+    address = "10.2.0.0/16"
+    
+    dc2_router [address = "10.2.0.1"]
+    
+    group dc2_production {
+      dc2_lb [address = "10.2.1.1"]
+      dc2_web01 [address = "10.2.1.10"]
+      dc2_web02 [address = "10.2.1.11"]
+      dc2_db [address = "10.2.2.10"]
+    }
+  }
+  
+  network datacenter_3 {
+    address = "10.3.0.0/16"
+    
+    dc3_router [address = "10.3.0.1"]
+    
+    group dc3_dr_site {
+      dc3_lb [address = "10.3.1.1"]
+      dc3_web01 [address = "10.3.1.10"]
+      dc3_db [address = "10.3.2.10"]
+      backup_storage [address = "10.3.3.100"]
+    }
+  }
+}
+@enduml

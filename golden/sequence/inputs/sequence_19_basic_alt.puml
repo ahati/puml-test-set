@@ -1,0 +1,8 @@
+@startuml
+Alice -> Bob: Request
+alt is valid
+Bob --> Alice: OK
+else is invalid
+Bob --> Alice: Error
+end
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+object "CustomerList" as list {
+  count = 3
+}
+object "Customer" as c1 {
+  name = "Alice"
+}
+object "Customer" as c2 {
+  name = "Bob"
+}
+object "Customer" as c3 {
+  name = "Carol"
+}
+list --> c1
+list --> c2
+list --> c3
+@enduml

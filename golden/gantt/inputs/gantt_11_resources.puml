@@ -1,0 +1,10 @@
+@startgantt
+[Frontend Development] lasts 20 days
+[Frontend Development] is assigned to Alice
+[Backend Development] lasts 25 days
+[Backend Development] is assigned to Bob
+[Database Design] lasts 10 days
+[Database Design] is assigned to Charlie
+[API Integration] lasts 15 days
+[API Integration] is assigned to Alice, Bob
+@endgantt

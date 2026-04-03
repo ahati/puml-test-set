@@ -1,0 +1,14 @@
+@startuml
+robust "SDA" as SDA
+robust "SCL" as SCL
+@0
+SDA is high
+SCL is high
+@10
+SDA is low
+@20
+SCL is low
+@30
+SDA is high
+SCL is high
+@enduml

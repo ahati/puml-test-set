@@ -1,0 +1,6 @@
+@startjson
+{
+  "name": "John",
+  "age": 30
+}
+@endjson

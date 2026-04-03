@@ -1,0 +1,13 @@
+@startmindmap
+* Documentation Hub
+** [[https://plantuml.com PlantUML Website]]
+*** [[https://plantuml.com/guide User Guide]]
+*** [[https://plantuml.com/faq FAQ]]
+** [[https://github.com GitHub]]
+*** [[https://github.com/plantuml/plantuml Repository]]
+** Internal Links
+*** [[#section1 Section 1]]
+*** [[#section2 Section 2]]
+** Email
+*** [[mailto:support@example.com Contact Support]]
+@endmindmap

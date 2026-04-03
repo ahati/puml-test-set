@@ -1,0 +1,32 @@
+@startuml
+title Microservices Architecture
+
+node "API Gateway" as GW {
+    component "Router"
+}
+
+node "User Service" as US {
+    component "User API"
+    database "UserDB"
+}
+
+node "Order Service" as OS {
+    component "Order API"
+    database "OrderDB"
+}
+
+node "Payment Service" as PS {
+    component "Payment API"
+}
+
+component "MessageQueue" as MQ
+
+GW --> US
+GW --> OS
+GW --> PS
+US --> US.db
+OS --> OS.db
+OS --> MQ
+MQ --> PS
+PS --> MQ
+@enduml

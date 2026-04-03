@@ -1,0 +1,6 @@
+@startuml
+Alice -> Bob: Start
+loop 3 times
+Bob --> Alice: Ping
+end
+@enduml

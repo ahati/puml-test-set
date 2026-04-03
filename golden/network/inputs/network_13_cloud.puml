@@ -1,0 +1,40 @@
+@startuml cloud_architecture
+nwdiag {
+  network public_internet {
+    users [address = "Any"]
+    cdn [address = "203.0.113.100"]
+  }
+  
+  network cloud_vpc {
+    address = "10.1.0.0/16"
+    
+    cdn [address = "10.1.0.1"]
+    
+    group public_subnet {
+      address = "10.1.1.0/24"
+      load_balancer [address = "10.1.1.1"]
+      bastion [address = "10.1.1.2"]
+    }
+    
+    group private_subnet {
+      address = "10.1.2.0/24"
+      web_server [address = "10.1.2.10"]
+      app_server [address = "10.1.2.20"]
+    }
+    
+    group database_subnet {
+      address = "10.1.3.0/24"
+      rds_primary [address = "10.1.3.10"]
+      rds_replica [address = "10.1.3.11"]
+    }
+  }
+  
+  network storage_network {
+    address = "10.1.100.0/24"
+    
+    rds_primary [address = "10.1.100.10"]
+    rds_replica [address = "10.1.100.11"]
+    s3_endpoint [address = "10.1.100.50"]
+  }
+}
+@enduml

@@ -1,0 +1,5 @@
+@startuml
+component "MyComponent" as C
+interface "MyInterface" as I
+C -() I
+@enduml

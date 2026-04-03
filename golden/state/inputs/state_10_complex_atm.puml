@@ -1,0 +1,16 @@
+@startuml
+title ATM State Machine
+
+[*] --> Idle
+Idle --> Checking : insertCard
+Checking --> VerifyPin : enterPin
+VerifyPin --> [ PIN OK ] Processing : correct
+VerifyPin --> [*] : wrong [3 attempts]
+Processing --> Withdraw : selectWithdraw
+Processing --> Deposit : selectDeposit
+Processing --> [*] : ejectCard
+Withdraw --> Dispensing : confirmAmount
+Deposit --> Accepting : enterAmount
+Dispensing --> Idle : takeCash
+Accepting --> Idle : depositComplete
+@enduml

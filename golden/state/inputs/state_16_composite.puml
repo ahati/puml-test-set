@@ -1,0 +1,8 @@
+@startuml
+state Composite {
+  state A
+  state B
+  A --> B
+}
+[*] --> Composite
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+robust "Fetch" as F
+robust "Decode" as D
+robust "Execute" as E
+@0
+F is active
+D is idle
+E is idle
+@10
+F is idle
+D is active
+@20
+D is idle
+E is active
+@enduml

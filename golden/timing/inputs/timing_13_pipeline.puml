@@ -1,0 +1,16 @@
+@startuml
+robust "Stage1" as S1
+robust "Stage2" as S2
+robust "Stage3" as S3
+@0
+S1 is OP1
+S2 is idle
+S3 is idle
+@10
+S1 is OP2
+S2 is OP1
+@20
+S1 is OP3
+S2 is OP2
+S3 is OP1
+@enduml

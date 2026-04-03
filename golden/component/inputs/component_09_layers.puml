@@ -1,0 +1,19 @@
+@startuml
+package "Presentation" {
+  [UI Components]
+  [Controllers]
+}
+package "Business" {
+  [Services]
+  [Domain Logic]
+}
+package "Data" {
+  [Repositories]
+  [Database]
+}
+[UI Components] --> [Controllers]
+[Controllers] --> [Services]
+[Services] --> [Domain Logic]
+[Domain Logic] --> [Repositories]
+[Repositories] --> [Database]
+@enduml

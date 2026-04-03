@@ -1,0 +1,8 @@
+@startuml
+[*] --> ForkState
+ForkState --> StateA
+ForkState --> StateB
+StateA --> JoinState
+StateB --> JoinState
+JoinState --> [*]
+@enduml

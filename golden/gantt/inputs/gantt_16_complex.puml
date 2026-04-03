@@ -1,0 +1,22 @@
+@startgantt
+project starts 2024-01-15
+[Requirements Gathering] lasts 10 days
+[Architecture Design] lasts 14 days
+[Architecture Design] starts at [Requirements Gathering]'s end
+[UI/UX Design] lasts 10 days
+[UI/UX Design] starts at [Requirements Gathering]'s end
+[Backend Development] lasts 30 days
+[Backend Development] starts at [Architecture Design]'s end
+[Frontend Development] lasts 25 days
+[Frontend Development] starts at [UI/UX Design]'s end
+[API Development] lasts 20 days
+[API Development] starts at [Architecture Design]'s end
+[Integration Testing] lasts 10 days
+[Integration Testing] starts at [Backend Development]'s end
+[Integration Testing] starts at [Frontend Development]'s end
+[User Acceptance Testing] lasts 7 days
+[User Acceptance Testing] starts at [Integration Testing]'s end
+[Deployment Preparation] lasts 5 days
+[Deployment Preparation] starts at [User Acceptance Testing]'s end
+[Go Live] happens at [Deployment Preparation]'s end
+@endgantt

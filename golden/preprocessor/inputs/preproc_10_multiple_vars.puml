@@ -1,0 +1,6 @@
+@startuml
+!define PERSON1 Alice
+!define PERSON2 Bob
+$PERSON1 -> $PERSON2 : Hello from $PERSON1
+$PERSON2 -> $PERSON1 : Reply from $PERSON2
+@enduml

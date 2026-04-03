@@ -1,0 +1,8 @@
+@startuml
+timing: A B
+@0 A is Idle
+@5 B is Idle
+A => B : Request
+@10 A is Waiting
+@15 @约束: max 10s
+@enduml

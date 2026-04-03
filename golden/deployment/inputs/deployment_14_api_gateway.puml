@@ -1,0 +1,11 @@
+@startuml
+actor Mobile
+actor Web
+node "API Gateway" as GW
+node "Auth Service" as Auth
+node "Backend" as BE
+Mobile --> GW
+Web --> GW
+GW --> Auth
+GW --> BE
+@enduml

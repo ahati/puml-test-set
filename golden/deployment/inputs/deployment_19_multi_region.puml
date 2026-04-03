@@ -1,0 +1,16 @@
+@startuml
+actor User
+node "Region US" {
+  node "App US"
+  database "DB US"
+}
+node "Region EU" {
+  node "App EU"
+  database "DB EU"
+}
+User --> App US
+User --> App EU
+App US --> DB US
+App EU --> DB EU
+App US ..> App EU : sync
+@enduml

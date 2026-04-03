@@ -1,0 +1,11 @@
+@startuml
+component [Mobile App]
+component [Web App]
+component [API Gateway]
+component [Auth Service]
+component [Backend Services]
+[Mobile App] --> [API Gateway]
+[Web App] --> [API Gateway]
+[API Gateway] --> [Auth Service]
+[API Gateway] --> [Backend Services]
+@enduml

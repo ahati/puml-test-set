@@ -1,0 +1,13 @@
+@startuml
+object "Context" as ctx {
+  strategy
+}
+object "Strategy" as s {
+  algorithm()
+}
+object "ConcreteStrategyA" as csa {
+  algorithm()
+}
+ctx --> s
+csa --|> s
+@enduml

@@ -1,0 +1,11 @@
+@startgantt
+project starts 2024-01-01
+[Project Kickoff] happens 2024-01-01
+[Sprint 1] lasts 14 days
+[Sprint 2] lasts 14 days
+[Sprint 2] starts at [Sprint 1]'s end
+[Sprint 3] lasts 14 days
+[Sprint 3] starts at [Sprint 2]'s end
+[Release] happens at [Sprint 3]'s end
+2024-01-01 to 2024-02-28
+@endgantt

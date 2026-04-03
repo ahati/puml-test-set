@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor User
+rectangle "Social Network" {
+  usecase "Create Post" as UC1
+  usecase "Like Post" as UC2
+  usecase "Follow User" as UC3
+  usecase "Send Message" as UC4
+}
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+@enduml

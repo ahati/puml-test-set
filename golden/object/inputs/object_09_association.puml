@@ -1,0 +1,13 @@
+@startuml
+object "Student" as s {
+  name = "John"
+}
+object "Course" as c {
+  title = "Math"
+}
+object "Enrollment" as e {
+  grade = "A"
+}
+s --> e
+c --> e
+@enduml

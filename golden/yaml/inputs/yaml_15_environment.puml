@@ -1,0 +1,57 @@
+@startyaml
+environments:
+  development:
+    name: Development
+    debug: true
+    database_url: postgres://dev:devpass@localhost:5432/dev_db
+    redis_url: redis://localhost:6379/0
+    api_endpoint: http://localhost:3000
+    log_level: DEBUG
+    features:
+      caching: false
+      rate_limiting: false
+      monitoring: false
+
+  staging:
+    name: Staging
+    debug: false
+    database_url: postgres://staging:stagingpass@staging-db.internal:5432/staging_db
+    redis_url: redis://staging-redis.internal:6379/0
+    api_endpoint: https://staging-api.example.com
+    log_level: INFO
+    features:
+      caching: true
+      rate_limiting: true
+      monitoring: true
+
+  production:
+    name: Production
+    debug: false
+    database_url: ${DATABASE_URL}
+    redis_url: ${REDIS_URL}
+    api_endpoint: https://api.example.com
+    log_level: WARNING
+    features:
+      caching: true
+      rate_limiting: true
+      monitoring: true
+      alerting: true
+
+env_mappings:
+  database:
+    host: ${DB_HOST:localhost}
+    port: ${DB_PORT:5432}
+    name: ${DB_NAME:app}
+    user: ${DB_USER:app}
+    password: ${DB_PASSWORD}
+
+  application:
+    port: ${APP_PORT:8080}
+    workers: ${WORKERS:4}
+    timeout: ${TIMEOUT:30}
+
+  external_services:
+    payment_gateway: ${PAYMENT_GATEWAY_URL}
+    email_service: ${EMAIL_SERVICE_URL}
+    storage_bucket: ${STORAGE_BUCKET}
+@endyaml

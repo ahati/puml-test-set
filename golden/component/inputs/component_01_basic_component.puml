@@ -1,0 +1,3 @@
+@startuml
+component Component1
+@enduml

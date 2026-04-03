@@ -1,0 +1,13 @@
+@startuml
+robust "Async1" as A1
+robust "Async2" as A2
+@0
+A1 is high
+A2 is low
+@5
+A2 is high
+@15
+A1 is low
+@20
+A2 is low
+@enduml

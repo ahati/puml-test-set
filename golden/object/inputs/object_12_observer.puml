@@ -1,0 +1,13 @@
+@startuml
+object "Subject" as sub {
+  state = "active"
+}
+object "Observer" as o1 {
+  name = "LogObserver"
+}
+object "Observer" as o2 {
+  name = "EmailObserver"
+}
+sub --> o1 : notify
+sub --> o2 : notify
+@enduml

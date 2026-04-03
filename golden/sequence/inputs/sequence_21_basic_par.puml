@@ -1,0 +1,7 @@
+@startuml
+par Parallel Action
+Alice -> Bob: Message1
+&&
+Carol -> Dave: Message2
+end
+@enduml

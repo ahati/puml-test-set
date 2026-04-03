@@ -1,0 +1,7 @@
+@startuml
+object "Database" as db {
+  instance = "singleton"
+  connected = true
+}
+note right of db : Only one instance
+@enduml

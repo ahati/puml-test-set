@@ -1,0 +1,6 @@
+@startuml
+object Person {
+    name = "John"
+    age = 30
+}
+@enduml

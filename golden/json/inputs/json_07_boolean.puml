@@ -1,0 +1,12 @@
+@startjson
+{
+  "is_active": true,
+  "is_deleted": false,
+  "has_permission": true,
+  "settings": {
+    "notifications": true,
+    "dark_mode": false,
+    "auto_save": true
+  }
+}
+@endjson

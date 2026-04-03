@@ -1,0 +1,5 @@
+@startuml
+[*] --> Idle
+Idle --> Processing : event
+Processing --> Idle : complete
+@enduml

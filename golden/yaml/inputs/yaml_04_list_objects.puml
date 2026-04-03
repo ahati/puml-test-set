@@ -1,0 +1,22 @@
+@startyaml
+employees:
+  - id: 1
+    name: John
+    department: Engineering
+  - id: 2
+    name: Jane
+    department: Marketing
+  - id: 3
+    name: Bob
+    department: Sales
+projects:
+  - name: Project Alpha
+    status: active
+    team:
+      - John
+      - Jane
+  - name: Project Beta
+    status: pending
+    team:
+      - Bob
+@endyaml

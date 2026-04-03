@@ -1,0 +1,18 @@
+@startmindmap
+* Project Overview
+** <&star> Features
+*** <&check> Completed
+*** <&clock> In Progress
+*** <&list> Planned
+** <&people> Team
+*** <&person> Developers
+*** <&person> Designers
+*** <&person> QA
+** <&gear> Technical
+*** <&code> Backend
+*** <&monitor> Frontend
+*** <&database> Database
+** <&flag> Milestones
+*** <&flag> Phase 1
+*** <&flag> Phase 2
+@endmindmap

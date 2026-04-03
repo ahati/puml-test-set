@@ -1,0 +1,10 @@
+@startuml
+state Active {
+  state Running
+  state Paused
+  --
+  state Substate1
+  state Substate2
+}
+[*] --> Active
+@enduml

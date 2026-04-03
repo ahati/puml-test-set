@@ -1,0 +1,13 @@
+@startuml
+component [Load Balancer]
+component [Node 1]
+component [Node 2]
+component [Node 3]
+component [Shared State]
+[Load Balancer] --> [Node 1]
+[Load Balancer] --> [Node 2]
+[Load Balancer] --> [Node 3]
+[Node 1] --> [Shared State]
+[Node 2] --> [Shared State]
+[Node 3] --> [Shared State]
+@enduml

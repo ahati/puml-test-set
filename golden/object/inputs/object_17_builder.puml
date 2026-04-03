@@ -1,0 +1,13 @@
+@startuml
+object "Builder" as b {
+  buildPart()
+}
+object "Product" as p {
+  parts = []
+}
+object "Director" as d {
+  construct()
+}
+d --> b
+b --> p
+@enduml

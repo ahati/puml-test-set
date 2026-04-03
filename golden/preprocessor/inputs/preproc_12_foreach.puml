@@ -1,0 +1,7 @@
+@startuml
+!$list = ["A", "B", "C"]
+!foreach $item in $list
+  participant $item
+!endfor
+Alice -> Bob: Hello
+@enduml

@@ -1,0 +1,42 @@
+@startyaml
+app:
+  name: MyApp
+  debug: false
+  secret_key: super-secret-key-change-in-production
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  handlers:
+    console:
+      enabled: true
+      stream: stdout
+    file:
+      enabled: true
+      path: /var/log/myapp/app.log
+      max_bytes: 10485760
+      backup_count: 5
+
+security:
+  cors:
+    allowed_origins:
+      - https://example.com
+      - https://api.example.com
+    allowed_methods:
+      - GET
+      - POST
+      - PUT
+      - DELETE
+    allowed_headers:
+      - Content-Type
+      - Authorization
+  jwt:
+    algorithm: HS256
+    expires_in: 3600
+    issuer: myapp
+
+rate_limiting:
+  enabled: true
+  requests_per_minute: 60
+  burst: 10
+@endyaml

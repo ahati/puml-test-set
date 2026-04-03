@@ -1,0 +1,15 @@
+@startuml
+robust "MOSI" as MOSI
+robust "MISO" as MISO
+robust "CLK" as CLK
+robust "CS" as CS
+@0
+CS is high
+CLK is low
+@10
+CS is low
+@20
+CLK is high
+@30
+CLK is low
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+object "Client" as cli {
+  request()
+}
+object "Adapter" as adp {
+  specificRequest()
+}
+object "Adaptee" as ade {
+  specificRequest()
+}
+cli --> adp
+adp --> ade
+@enduml

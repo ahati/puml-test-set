@@ -1,0 +1,16 @@
+@startuml
+object "Order" as o1 {
+  id = 1001
+  total = 99.99
+}
+object "OrderItem" as i1 {
+  product = "Widget"
+  qty = 2
+}
+object "OrderItem" as i2 {
+  product = "Gadget"
+  qty = 1
+}
+o1 *-- i1
+o1 *-- i2
+@enduml

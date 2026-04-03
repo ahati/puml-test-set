@@ -1,0 +1,14 @@
+@startuml multiple_servers
+nwdiag {
+  network production {
+    address = "172.16.0.0/24"
+    
+    web01 [address = "172.16.0.10"]
+    web02 [address = "172.16.0.11"]
+    web03 [address = "172.16.0.12"]
+    app01 [address = "172.16.0.20"]
+    app02 [address = "172.16.0.21"]
+    db01 [address = "172.16.0.30"]
+  }
+}
+@enduml

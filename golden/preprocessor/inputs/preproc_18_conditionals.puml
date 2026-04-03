@@ -1,0 +1,9 @@
+@startuml
+!$debug = true
+!if $debug
+  note left: Debug mode
+!else
+  note left: Production mode
+!endif
+Alice -> Bob: Hello
+@enduml

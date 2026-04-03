@@ -1,0 +1,30 @@
+@startyaml
+defaults: &defaults
+  adapter: postgres
+  host: localhost
+  port: 5432
+
+development:
+  database: dev_db
+  <<: *defaults
+
+production:
+  database: prod_db
+  host: db.production.com
+  <<: *defaults
+
+base_user: &base_user
+  role: user
+  permissions:
+    - read
+    - write
+
+admin_user:
+  <<: *base_user
+  role: admin
+  permissions:
+    - read
+    - write
+    - delete
+    - admin
+@endyaml

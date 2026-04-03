@@ -1,0 +1,26 @@
+@startuml group_nodes
+nwdiag {
+  network frontend {
+    address = "192.168.10.0/24"
+    
+    group web_tier {
+      web01 [address = "192.168.10.10"]
+      web02 [address = "192.168.10.11"]
+    }
+  }
+  
+  network backend {
+    address = "192.168.20.0/24"
+    
+    group app_tier {
+      app01 [address = "192.168.20.10"]
+      app02 [address = "192.168.20.11"]
+    }
+    
+    group db_tier {
+      db01 [address = "192.168.20.20"]
+      db02 [address = "192.168.20.21"]
+    }
+  }
+}
+@enduml
